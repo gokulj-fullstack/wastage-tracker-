@@ -1,0 +1,10820 @@
+{
+  "vegetable_fruit": [
+    [
+      "Tomato",
+      "தக்காளி",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "tomato"
+    ],
+    [
+      "Big Onion",
+      "பெரிய வெங்காயம்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Shallot",
+      "சின்ன வெங்காயம்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Potato",
+      "உருளைக்கிழங்கு",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Carrot",
+      "கேரட்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Beetroot",
+      "பீட்ரூட்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Radish",
+      "முள்ளங்கி",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Brinjal",
+      "கத்தரிக்காய்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Okra",
+      "வெண்டைக்காய்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Drumstick",
+      "முருங்கைக்காய்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Bottle Gourd",
+      "சுரைக்காய்",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Ridge Gourd",
+      "பீர்க்கங்காய்",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Snake Gourd",
+      "புடலங்காய்",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Bitter Gourd",
+      "பாகற்காய்",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Ivy Gourd",
+      "கோவைக்காய்",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Ash Gourd",
+      "வெள்ளைப் பூசணி",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Yellow Pumpkin",
+      "மஞ்சள் பூசணி",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "root"
+    ],
+    [
+      "Chow Chow",
+      "சௌசௌ",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Cucumber",
+      "வெள்ளரிக்காய்",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Yellow Cucumber",
+      "மஞ்சள் வெள்ளரி",
+      "vegetable",
+      "Gourds and cucumbers",
+      "kg",
+      "gourd"
+    ],
+    [
+      "French Beans",
+      "பீன்ஸ்",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Cluster Beans",
+      "கொத்தவரங்காய்",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Broad Beans",
+      "அவரைக்காய்",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Yardlong Beans",
+      "காராமணி காய்",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Green Peas",
+      "பச்சைப் பட்டாணி",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Fresh Field Beans",
+      "பச்சை மொச்சை",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Butter Beans",
+      "பட்டர் பீன்ஸ்",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Double Beans",
+      "டபுள் பீன்ஸ்",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Snow Peas",
+      "ஸ்னோ பீஸ்",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Winged Beans",
+      "சிறகவரை",
+      "vegetable",
+      "Beans and peas",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Elephant Foot Yam",
+      "சேனைக்கிழங்கு",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Taro",
+      "சேப்பங்கிழங்கு",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Sweet Potato",
+      "சர்க்கரைவள்ளிக்கிழங்கு",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Tapioca",
+      "மரவள்ளிக்கிழங்கு",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Chinese Potato",
+      "சிறுகிழங்கு",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Turnip",
+      "டர்னிப்",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Ginger",
+      "இஞ்சி",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Garlic",
+      "பூண்டு",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Fresh Turmeric",
+      "பச்சை மஞ்சள்",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Baby Potato",
+      "சின்ன உருளைக்கிழங்கு",
+      "vegetable",
+      "Roots and bulbs",
+      "kg",
+      "root"
+    ],
+    [
+      "Raw Banana",
+      "வாழைக்காய்",
+      "vegetable",
+      "Local vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Banana Stem",
+      "வாழைத்தண்டு",
+      "vegetable",
+      "Local vegetables",
+      "piece",
+      "root"
+    ],
+    [
+      "Banana Flower",
+      "வாழைப்பூ",
+      "vegetable",
+      "Local vegetables",
+      "piece",
+      "root"
+    ],
+    [
+      "Raw Mango",
+      "மாங்காய்",
+      "vegetable",
+      "Local vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Green Chilli",
+      "பச்சை மிளகாய்",
+      "vegetable",
+      "Local vegetables",
+      "kg",
+      "pepper"
+    ],
+    [
+      "Lemon",
+      "எலுமிச்சை",
+      "vegetable",
+      "Local vegetables",
+      "piece",
+      "root"
+    ],
+    [
+      "Cabbage",
+      "முட்டைக்கோஸ்",
+      "vegetable",
+      "Local vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Cauliflower",
+      "காலிஃபிளவர்",
+      "vegetable",
+      "Local vegetables",
+      "piece",
+      "flower"
+    ],
+    [
+      "Knol Khol",
+      "நூல்கோல்",
+      "vegetable",
+      "Local vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Turkey Berry",
+      "சுண்டைக்காய்",
+      "vegetable",
+      "Local vegetables",
+      "gram",
+      "root"
+    ],
+    [
+      "Green Capsicum",
+      "பச்சை குடைமிளகாய்",
+      "vegetable",
+      "Salad vegetables",
+      "kg",
+      "pepper"
+    ],
+    [
+      "Red Capsicum",
+      "சிவப்பு குடைமிளகாய்",
+      "vegetable",
+      "Salad vegetables",
+      "kg",
+      "pepper"
+    ],
+    [
+      "Yellow Capsicum",
+      "மஞ்சள் குடைமிளகாய்",
+      "vegetable",
+      "Salad vegetables",
+      "kg",
+      "pepper"
+    ],
+    [
+      "Broccoli",
+      "ப்ரோக்கோலி",
+      "vegetable",
+      "Salad vegetables",
+      "kg",
+      "flower"
+    ],
+    [
+      "Purple Cabbage",
+      "ஊதா முட்டைக்கோஸ்",
+      "vegetable",
+      "Salad vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Cherry Tomato",
+      "செர்ரி தக்காளி",
+      "vegetable",
+      "Salad vegetables",
+      "gram",
+      "tomato"
+    ],
+    [
+      "Zucchini",
+      "சுக்கினி",
+      "vegetable",
+      "Salad vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Baby Corn",
+      "பேபி கார்ன்",
+      "vegetable",
+      "Salad vegetables",
+      "gram",
+      "corn"
+    ],
+    [
+      "Sweet Corn Cob",
+      "ஸ்வீட் கார்ன் கதிர்",
+      "vegetable",
+      "Salad vegetables",
+      "piece",
+      "corn"
+    ],
+    [
+      "Lettuce",
+      "லெட்டூஸ்",
+      "vegetable",
+      "Salad vegetables",
+      "piece",
+      "root"
+    ],
+    [
+      "Spinach",
+      "பாலக்கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Siru Keerai",
+      "சிறுகீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Arai Keerai",
+      "அரைக்கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Mulai Keerai",
+      "முளைக்கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Drumstick Leaves",
+      "முருங்கைக்கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Fenugreek Leaves",
+      "வெந்தயக்கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Agathi Leaves",
+      "அகத்திக்கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Ponnanganni",
+      "பொன்னாங்கண்ணிக்கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Black Nightshade Greens",
+      "மணத்தக்காளிக்கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Red Amaranth",
+      "சிவப்புக் கீரை",
+      "leafy",
+      "Greens",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Coriander Leaves",
+      "கொத்தமல்லித்தழை",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "herb"
+    ],
+    [
+      "Mint",
+      "புதினா",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "herb"
+    ],
+    [
+      "Curry Leaves",
+      "கறிவேப்பிலை",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "herb"
+    ],
+    [
+      "Spring Onion",
+      "வெங்காயத்தாள்",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Dill",
+      "சதகுப்பை",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Gongura",
+      "புளிச்சக்கீரை",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Balloon Vine Greens",
+      "முடக்கத்தான் கீரை",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Indian Pennywort",
+      "வல்லாரைக்கீரை",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Thandu Keerai",
+      "தண்டுக்கீரை",
+      "leafy",
+      "Herbs and leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Banana Leaf",
+      "வாழை இலை",
+      "leafy",
+      "Herbs and leaves",
+      "piece",
+      "leaf"
+    ],
+    [
+      "Robusta Banana",
+      "ரொபஸ்டா வாழைப்பழம்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "banana"
+    ],
+    [
+      "Poovan Banana",
+      "பூவன் பழம்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "banana"
+    ],
+    [
+      "Rasthali Banana",
+      "ரஸ்தாளி பழம்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "banana"
+    ],
+    [
+      "Red Banana",
+      "செவ்வாழைப்பழம்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "banana"
+    ],
+    [
+      "Yelakki Banana",
+      "ஏலக்கி வாழைப்பழம்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "banana"
+    ],
+    [
+      "Nendran Banana",
+      "நேந்திரம் பழம்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "banana"
+    ],
+    [
+      "Karpooravalli Banana",
+      "கற்பூரவள்ளி பழம்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "banana"
+    ],
+    [
+      "Hill Banana",
+      "மலை வாழைப்பழம்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "banana"
+    ],
+    [
+      "Coconut",
+      "தேங்காய்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "coconut"
+    ],
+    [
+      "Tender Coconut",
+      "இளநீர்",
+      "fruit",
+      "Bananas and coconuts",
+      "piece",
+      "coconut"
+    ],
+    [
+      "Apple",
+      "ஆப்பிள்",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Orange",
+      "ஆரஞ்சு",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "citrus"
+    ],
+    [
+      "Sweet Lime",
+      "சாத்துக்குடி",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "citrus"
+    ],
+    [
+      "Pomegranate",
+      "மாதுளை",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Guava",
+      "கொய்யாப்பழம்",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Papaya",
+      "பப்பாளி",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "melon"
+    ],
+    [
+      "Watermelon",
+      "தர்பூசணி",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "melon"
+    ],
+    [
+      "Muskmelon",
+      "கிர்ணிப்பழம்",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "melon"
+    ],
+    [
+      "Pineapple",
+      "அன்னாசிப்பழம்",
+      "fruit",
+      "Fresh fruits",
+      "piece",
+      "fruit"
+    ],
+    [
+      "Sapota",
+      "சப்போட்டா",
+      "fruit",
+      "Fresh fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Banganapalli Mango",
+      "பங்கனபள்ளி மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Alphonso Mango",
+      "அல்போன்சா மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Imam Pasand Mango",
+      "இமாம் பசந்த் மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Totapuri Mango",
+      "கிளிமூக்கு மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Neelam Mango",
+      "நீலம் மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Rumani Mango",
+      "ருமானி மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Senthoora Mango",
+      "செந்தூர மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Malgoa Mango",
+      "மல்கோவா மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Kesar Mango",
+      "கேசர் மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Kalapadi Mango",
+      "காலாப்பாடி மாம்பழம்",
+      "fruit",
+      "Mangoes",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Jackfruit Bulbs",
+      "பலாச்சுளை",
+      "fruit",
+      "Seasonal fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Custard Apple",
+      "சீதாப்பழம்",
+      "fruit",
+      "Seasonal fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Indian Gooseberry",
+      "நெல்லிக்காய்",
+      "fruit",
+      "Seasonal fruits",
+      "kg",
+      "berry"
+    ],
+    [
+      "Jamun",
+      "நாவல் பழம்",
+      "fruit",
+      "Seasonal fruits",
+      "kg",
+      "berry"
+    ],
+    [
+      "Wood Apple",
+      "விளாம்பழம்",
+      "fruit",
+      "Seasonal fruits",
+      "piece",
+      "fruit"
+    ],
+    [
+      "Ice Apple",
+      "நுங்கு",
+      "fruit",
+      "Seasonal fruits",
+      "piece",
+      "fruit"
+    ],
+    [
+      "Indian Jujube",
+      "இலந்தைப்பழம்",
+      "fruit",
+      "Seasonal fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Rose Apple",
+      "பன்னீர் ஆப்பிள்",
+      "fruit",
+      "Seasonal fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Star Fruit",
+      "நட்சத்திரப் பழம்",
+      "fruit",
+      "Seasonal fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Fresh Fig",
+      "அத்திப்பழம்",
+      "fruit",
+      "Seasonal fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Green Seedless Grapes",
+      "பச்சை விதையில்லா திராட்சை",
+      "fruit",
+      "Grapes and berries",
+      "kg",
+      "berry"
+    ],
+    [
+      "Black Seedless Grapes",
+      "கருப்பு விதையில்லா திராட்சை",
+      "fruit",
+      "Grapes and berries",
+      "kg",
+      "berry"
+    ],
+    [
+      "Red Globe Grapes",
+      "ரெட் குளோப் திராட்சை",
+      "fruit",
+      "Grapes and berries",
+      "kg",
+      "berry"
+    ],
+    [
+      "Muscat Grapes",
+      "பன்னீர் திராட்சை",
+      "fruit",
+      "Grapes and berries",
+      "kg",
+      "berry"
+    ],
+    [
+      "Strawberry",
+      "ஸ்ட்ராபெர்ரி",
+      "fruit",
+      "Grapes and berries",
+      "gram",
+      "berry"
+    ],
+    [
+      "Blueberry",
+      "ப்ளூபெர்ரி",
+      "fruit",
+      "Grapes and berries",
+      "gram",
+      "berry"
+    ],
+    [
+      "Mulberry",
+      "மல்பெர்ரி",
+      "fruit",
+      "Grapes and berries",
+      "gram",
+      "berry"
+    ],
+    [
+      "Fresh Cherry",
+      "செர்ரி பழம்",
+      "fruit",
+      "Grapes and berries",
+      "gram",
+      "berry"
+    ],
+    [
+      "Raspberry",
+      "ராஸ்பெர்ரி",
+      "fruit",
+      "Grapes and berries",
+      "gram",
+      "berry"
+    ],
+    [
+      "Blackberry",
+      "பிளாக்பெர்ரி",
+      "fruit",
+      "Grapes and berries",
+      "gram",
+      "berry"
+    ],
+    [
+      "Pear",
+      "பேரிக்காய்",
+      "fruit",
+      "Other fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Plum",
+      "பிளம்ஸ்",
+      "fruit",
+      "Other fruits",
+      "kg",
+      "berry"
+    ],
+    [
+      "Peach",
+      "பீச் பழம்",
+      "fruit",
+      "Other fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Kiwi",
+      "கிவி",
+      "fruit",
+      "Other fruits",
+      "piece",
+      "fruit"
+    ],
+    [
+      "Dragon Fruit",
+      "டிராகன் பழம்",
+      "fruit",
+      "Other fruits",
+      "piece",
+      "fruit"
+    ],
+    [
+      "Avocado",
+      "வெண்ணெய்ப்பழம்",
+      "fruit",
+      "Other fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Lychee",
+      "லிச்சி",
+      "fruit",
+      "Other fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Rambutan",
+      "ரம்புட்டான்",
+      "fruit",
+      "Other fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Mangosteen",
+      "மங்குஸ்தான்",
+      "fruit",
+      "Other fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Passion Fruit",
+      "பேஷன் பழம்",
+      "fruit",
+      "Other fruits",
+      "kg",
+      "fruit"
+    ],
+    [
+      "Button Mushroom",
+      "பட்டன் காளான்",
+      "vegetable",
+      "Specialty produce",
+      "gram",
+      "root"
+    ],
+    [
+      "Oyster Mushroom",
+      "சிப்பிக் காளான்",
+      "vegetable",
+      "Specialty produce",
+      "gram",
+      "root"
+    ],
+    [
+      "White Brinjal",
+      "வெள்ளை கத்தரிக்காய்",
+      "vegetable",
+      "Specialty produce",
+      "kg",
+      "root"
+    ],
+    [
+      "Striped Brinjal",
+      "வரிக் கத்தரிக்காய்",
+      "vegetable",
+      "Specialty produce",
+      "kg",
+      "root"
+    ],
+    [
+      "Bajji Chilli",
+      "பஜ்ஜி மிளகாய்",
+      "vegetable",
+      "Specialty produce",
+      "kg",
+      "pepper"
+    ],
+    [
+      "Raw Jackfruit",
+      "பலாக்காய்",
+      "vegetable",
+      "Specialty produce",
+      "kg",
+      "root"
+    ],
+    [
+      "Raw Papaya",
+      "பப்பாளிக்காய்",
+      "vegetable",
+      "Specialty produce",
+      "kg",
+      "root"
+    ],
+    [
+      "Red Radish",
+      "சிவப்பு முள்ளங்கி",
+      "vegetable",
+      "Specialty produce",
+      "kg",
+      "root"
+    ],
+    [
+      "English Cucumber",
+      "விதையில்லா வெள்ளரி",
+      "vegetable",
+      "Specialty produce",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Mango Ginger",
+      "மாங்காய் இஞ்சி",
+      "vegetable",
+      "Specialty produce",
+      "gram",
+      "root"
+    ]
+  ],
+  "rice_provision": [
+    [
+      "Ponni Boiled Rice",
+      "பொன்னி புழுங்கல் அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Ponni Raw Rice",
+      "பொன்னி பச்சரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Idli Rice",
+      "இட்லி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Sona Masuri Rice",
+      "சோனா மசூரி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Basmati Rice",
+      "பாஸ்மதி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Seeraga Samba Rice",
+      "சீரக சம்பா அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Broken Rice",
+      "குருணை அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Matta Rice",
+      "மட்டை அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Brown Rice",
+      "கைக்குத்தல் பழுப்பு அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "IR 20 Rice",
+      "ஐஆர் 20 அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Mapillai Samba",
+      "மாப்பிள்ளை சம்பா",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Karuppu Kavuni",
+      "கருப்பு கவுனி",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Kattuyanam",
+      "காட்டுயானம்",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Poongar",
+      "பூங்கார்",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Kichili Samba",
+      "கிச்சிலி சம்பா",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Thooyamalli",
+      "தூயமல்லி",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Kuruvikar",
+      "குருவிக்கார்",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Kuzhiyadichan",
+      "குழியடிச்சான்",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Ilupai Poo Samba",
+      "இலுப்பைப்பூ சம்பா",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Karunguruvai",
+      "கருங்குறுவை",
+      "grain",
+      "Traditional rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Wheat",
+      "கோதுமை",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Finger Millet",
+      "கேழ்வரகு",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Pearl Millet",
+      "கம்பு",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Foxtail Millet",
+      "தினை",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Little Millet",
+      "சாமை",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Barnyard Millet",
+      "குதிரைவாலி",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Kodo Millet",
+      "வரகு",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Sorghum",
+      "சோளம்",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Barley",
+      "பார்லி",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Maize",
+      "மக்காச்சோளம்",
+      "grain",
+      "Grains and millets",
+      "kg",
+      "rice"
+    ],
+    [
+      "Toor Dal",
+      "துவரம் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Chana Dal",
+      "கடலைப் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Moong Dal",
+      "பாசிப்பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Whole White Urad",
+      "வெள்ளை முழு உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Split White Urad",
+      "உடைத்த வெள்ளை உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Whole Black Urad",
+      "கருப்பு உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Masoor Dal",
+      "மசூர் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Green Gram",
+      "பச்சைப்பயறு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Roasted Gram",
+      "பொட்டுக்கடலை",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Black Chickpeas",
+      "கருப்பு கொண்டைக்கடலை",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "White Chickpeas",
+      "வெள்ளை கொண்டைக்கடலை",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Kidney Beans",
+      "ராஜ்மா",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "White Cowpeas",
+      "வெள்ளைக் காராமணி",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Red Cowpeas",
+      "சிவப்புக் காராமணி",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Horse Gram",
+      "கொள்ளு",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Dried Green Peas",
+      "காய்ந்த பச்சைப் பட்டாணி",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Dried White Peas",
+      "வெள்ளைப் பட்டாணி",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Dry Field Beans",
+      "உலர் மொச்சை",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Soybeans",
+      "சோயா பீன்ஸ்",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Split Black Urad",
+      "உடைத்த கருப்பு உளுந்து",
+      "grain",
+      "Beans and legumes",
+      "kg",
+      "rice"
+    ],
+    [
+      "Wheat Flour",
+      "கோதுமை மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Maida",
+      "மைதா",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Rice Flour",
+      "அரிசி மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Gram Flour",
+      "கடலை மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Ragi Flour",
+      "கேழ்வரகு மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Corn Flour",
+      "சோள ஸ்டார்ச் மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Bajji Mix",
+      "பஜ்ஜி மாவு",
+      "grain",
+      "Flours",
+      "packet",
+      "rice"
+    ],
+    [
+      "Idiyappam Flour",
+      "இடியாப்ப மாவு",
+      "grain",
+      "Flours",
+      "packet",
+      "rice"
+    ],
+    [
+      "Puttu Flour",
+      "புட்டு மாவு",
+      "grain",
+      "Flours",
+      "packet",
+      "rice"
+    ],
+    [
+      "Multigrain Atta",
+      "பலதானிய மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Semolina",
+      "ரவை",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "bread"
+    ],
+    [
+      "Wheat Rava",
+      "கோதுமை ரவை",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Vermicelli",
+      "சேமியா",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "bread"
+    ],
+    [
+      "Rice Sevai",
+      "அரிசி சேவை",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "bread"
+    ],
+    [
+      "White Poha",
+      "வெள்ளை அவல்",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Red Poha",
+      "சிவப்பு அவல்",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Sago",
+      "ஜவ்வரிசி",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Oats",
+      "ஓட்ஸ்",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Puffed Rice",
+      "பொரி",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Ragi Vermicelli",
+      "கேழ்வரகு சேமியா",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "bread"
+    ],
+    [
+      "Sugar",
+      "சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Jaggery",
+      "வெல்லம்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Jaggery",
+      "கருப்பட்டி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Country Sugar",
+      "நாட்டுச் சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Rock Salt",
+      "கல் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Iodised Salt",
+      "அயோடின் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "packet",
+      "spice"
+    ],
+    [
+      "Tamarind",
+      "புளி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Sugar Candy",
+      "கல்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Candy",
+      "பனங்கற்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Dry Coconut",
+      "கொப்பரைத் தேங்காய்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Sunflower Oil",
+      "சூரியகாந்தி எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Groundnut Oil",
+      "கடலை எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Sesame Oil",
+      "நல்லெண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Coconut Oil",
+      "தேங்காய் எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Palm Oil",
+      "பாமாயில்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Rice Bran Oil",
+      "அரிசித் தவிட்டு எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Mustard Oil",
+      "கடுகு எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Ghee",
+      "நெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Vanaspati",
+      "வனஸ்பதி",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "pack"
+    ],
+    [
+      "Soybean Oil",
+      "சோயா எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Mustard Seeds",
+      "கடுகு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cumin",
+      "சீரகம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Black Pepper",
+      "மிளகு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Fennel",
+      "சோம்பு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Fenugreek",
+      "வெந்தயம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Coriander Seeds",
+      "தனியா",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Dry Red Chilli",
+      "காய்ந்த மிளகாய்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Turmeric Fingers",
+      "விரலி மஞ்சள்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Carom Seeds",
+      "ஓமம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Poppy Seeds",
+      "கசகசா",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Green Cardamom",
+      "ஏலக்காய்",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cloves",
+      "கிராம்பு",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cinnamon",
+      "பட்டை",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Bay Leaf",
+      "பிரியாணி இலை",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Star Anise",
+      "அன்னாசிப்பூ",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Nutmeg",
+      "ஜாதிக்காய்",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Mace",
+      "ஜாதிப்பத்திரி",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Stone Flower",
+      "கல்பாசி",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Black Cardamom",
+      "கருப்பு ஏலக்காய்",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Dry Ginger",
+      "சுக்கு",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Turmeric Powder",
+      "மஞ்சள் தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chilli Powder",
+      "மிளகாய்த்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "pepper"
+    ],
+    [
+      "Coriander Powder",
+      "மல்லித்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Sambar Powder",
+      "சாம்பார் பொடி",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Rasam Powder",
+      "ரசப்பொடி",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Garam Masala",
+      "கரம் மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chicken Masala",
+      "சிக்கன் மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Biryani Masala",
+      "பிரியாணி மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Asafoetida Powder",
+      "பெருங்காயத் தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Pepper Powder",
+      "மிளகுத்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "pepper"
+    ],
+    [
+      "Idli Mix",
+      "இட்லி மிக்ஸ்",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Rava Dosa Mix",
+      "ரவா தோசை மிக்ஸ்",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Rava Idli Mix",
+      "ரவா இட்லி மிக்ஸ்",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Adai Mix",
+      "அடை மாவு",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Pongal Mix",
+      "பொங்கல் மிக்ஸ்",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Upma Mix",
+      "உப்புமா மிக்ஸ்",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Gulab Jamun Mix",
+      "குலோப் ஜாமுன் மிக்ஸ்",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Payasam Mix",
+      "பாயச மிக்ஸ்",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Health Mix",
+      "சத்து மாவு",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Appam Mix",
+      "ஆப்ப மாவு",
+      "grocery",
+      "Ready mixes",
+      "packet",
+      "bread"
+    ],
+    [
+      "Urad Papad",
+      "உளுந்து அப்பளம்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "bread"
+    ],
+    [
+      "Rice Papad",
+      "அரிசி அப்பளம்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "bread"
+    ],
+    [
+      "Sago Fryums",
+      "ஜவ்வரிசி வடாம்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "bread"
+    ],
+    [
+      "Chilli Vathal",
+      "மோர் மிளகாய்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "spice"
+    ],
+    [
+      "Onion Vadagam",
+      "வெங்காய வடகம்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "pack"
+    ],
+    [
+      "Mango Pickle",
+      "மாங்காய் ஊறுகாய்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "spice"
+    ],
+    [
+      "Lime Pickle",
+      "எலுமிச்சை ஊறுகாய்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "spice"
+    ],
+    [
+      "Garlic Pickle",
+      "பூண்டு ஊறுகாய்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "spice"
+    ],
+    [
+      "Idli Podi",
+      "இட்லி பொடி",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "pack"
+    ],
+    [
+      "Tamarind Rice Mix",
+      "புளியோதரை பேஸ்ட்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "bread"
+    ],
+    [
+      "Pumpkin Seeds",
+      "பூசணி விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Sunflower Seeds",
+      "சூரியகாந்தி விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Flax Seeds",
+      "ஆளிவிதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Chia Seeds",
+      "சியா விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Basil Seeds",
+      "சப்ஜா விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Watermelon Seeds",
+      "தர்பூசணி விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Muskmelon Seeds",
+      "முலாம்பழ விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "White Sesame",
+      "வெள்ளை எள்",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Black Sesame",
+      "கருப்பு எள்",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Halim Seeds",
+      "ஹலீம் விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ]
+  ],
+  "supermarket": [
+    [
+      "Tomato",
+      "தக்காளி",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "tomato"
+    ],
+    [
+      "Big Onion",
+      "பெரிய வெங்காயம்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Shallot",
+      "சின்ன வெங்காயம்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Potato",
+      "உருளைக்கிழங்கு",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Carrot",
+      "கேரட்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Beetroot",
+      "பீட்ரூட்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Radish",
+      "முள்ளங்கி",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Brinjal",
+      "கத்தரிக்காய்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "root"
+    ],
+    [
+      "Okra",
+      "வெண்டைக்காய்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Drumstick",
+      "முருங்கைக்காய்",
+      "vegetable",
+      "Vegetables",
+      "kg",
+      "gourd"
+    ],
+    [
+      "Sugar",
+      "சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Jaggery",
+      "வெல்லம்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Jaggery",
+      "கருப்பட்டி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Country Sugar",
+      "நாட்டுச் சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Rock Salt",
+      "கல் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Iodised Salt",
+      "அயோடின் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "packet",
+      "spice"
+    ],
+    [
+      "Tamarind",
+      "புளி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Sugar Candy",
+      "கல்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Candy",
+      "பனங்கற்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Dry Coconut",
+      "கொப்பரைத் தேங்காய்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Ponni Boiled Rice",
+      "பொன்னி புழுங்கல் அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Ponni Raw Rice",
+      "பொன்னி பச்சரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Idli Rice",
+      "இட்லி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Sona Masuri Rice",
+      "சோனா மசூரி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Basmati Rice",
+      "பாஸ்மதி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Seeraga Samba Rice",
+      "சீரக சம்பா அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Broken Rice",
+      "குருணை அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Matta Rice",
+      "மட்டை அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Brown Rice",
+      "கைக்குத்தல் பழுப்பு அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "IR 20 Rice",
+      "ஐஆர் 20 அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Toor Dal",
+      "துவரம் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Chana Dal",
+      "கடலைப் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Moong Dal",
+      "பாசிப்பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Whole White Urad",
+      "வெள்ளை முழு உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Split White Urad",
+      "உடைத்த வெள்ளை உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Whole Black Urad",
+      "கருப்பு உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Masoor Dal",
+      "மசூர் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Green Gram",
+      "பச்சைப்பயறு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Roasted Gram",
+      "பொட்டுக்கடலை",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Black Chickpeas",
+      "கருப்பு கொண்டைக்கடலை",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Sunflower Oil",
+      "சூரியகாந்தி எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Groundnut Oil",
+      "கடலை எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Sesame Oil",
+      "நல்லெண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Coconut Oil",
+      "தேங்காய் எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Palm Oil",
+      "பாமாயில்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Rice Bran Oil",
+      "அரிசித் தவிட்டு எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Mustard Oil",
+      "கடுகு எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Ghee",
+      "நெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Vanaspati",
+      "வனஸ்பதி",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "pack"
+    ],
+    [
+      "Soybean Oil",
+      "சோயா எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Toned Milk",
+      "டோன்டு பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Full Cream Milk",
+      "முழுக் கொழுப்பு பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Cow Milk",
+      "பசும்பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Buffalo Milk",
+      "எருமைப்பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Skimmed Milk",
+      "கொழுப்பு நீக்கிய பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Standardised Milk",
+      "நிலைப்படுத்தப்பட்ட பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Milk Powder",
+      "பால் பவுடர்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "White Egg",
+      "வெள்ளை முட்டை",
+      "dairy",
+      "Milk and eggs",
+      "piece",
+      "egg"
+    ],
+    [
+      "Country Chicken Egg",
+      "நாட்டுக்கோழி முட்டை",
+      "dairy",
+      "Milk and eggs",
+      "piece",
+      "egg"
+    ],
+    [
+      "Brown Egg",
+      "பழுப்பு முட்டை",
+      "dairy",
+      "Milk and eggs",
+      "piece",
+      "egg"
+    ],
+    [
+      "Curd",
+      "தயிர்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Buttermilk",
+      "மோர்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "oil"
+    ],
+    [
+      "Paneer",
+      "பனீர்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Salted Butter",
+      "உப்பு வெண்ணெய்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "oil"
+    ],
+    [
+      "Unsalted Butter",
+      "உப்பில்லா வெண்ணெய்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "oil"
+    ],
+    [
+      "Cheese Slices",
+      "சீஸ் துண்டுகள்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Mozzarella Cheese",
+      "மொசரெல்லா சீஸ்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Fresh Cream",
+      "ஃப்ரெஷ் கிரீம்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Condensed Milk",
+      "சுண்டிய இனிப்புப் பால்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Sweet Lassi",
+      "இனிப்பு லஸ்ஸி",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "White Bread",
+      "வெள்ளை பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Whole Wheat Bread",
+      "கோதுமை பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Brown Bread",
+      "பிரவுன் பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Milk Bread",
+      "மில்க் பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Multigrain Bread",
+      "பலதானிய பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Fruit Bread",
+      "பழ பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Pav Buns",
+      "பாவ் பன்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Burger Buns",
+      "பர்கர் பன்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Pizza Base",
+      "பீட்சா பேஸ்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Rusk",
+      "ரஸ்க்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Instant Noodles",
+      "உடனடி நூடுல்ஸ்",
+      "grocery",
+      "Convenience foods",
+      "packet",
+      "bread"
+    ],
+    [
+      "Macaroni",
+      "மக்ரோனி",
+      "grocery",
+      "Convenience foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Penne Pasta",
+      "பென்னே பாஸ்தா",
+      "grocery",
+      "Convenience foods",
+      "packet",
+      "bread"
+    ],
+    [
+      "Corn Flakes",
+      "கார்ன் ஃப்ளேக்ஸ்",
+      "grocery",
+      "Convenience foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Muesli",
+      "மியூஸ்லி",
+      "grocery",
+      "Convenience foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Tomato Ketchup",
+      "தக்காளி சாஸ்",
+      "grocery",
+      "Convenience foods",
+      "bottle",
+      "pack"
+    ],
+    [
+      "Mayonnaise",
+      "மயோனெய்ஸ்",
+      "grocery",
+      "Convenience foods",
+      "bottle",
+      "pack"
+    ],
+    [
+      "Mixed Fruit Jam",
+      "கலவைப் பழ ஜாம்",
+      "grocery",
+      "Convenience foods",
+      "bottle",
+      "bread"
+    ],
+    [
+      "Honey",
+      "தேன்",
+      "grocery",
+      "Convenience foods",
+      "bottle",
+      "pack"
+    ],
+    [
+      "Peanut Butter",
+      "வேர்க்கடலை வெண்ணெய்",
+      "grocery",
+      "Convenience foods",
+      "bottle",
+      "pack"
+    ],
+    [
+      "Frozen Green Peas",
+      "உறைந்த பட்டாணி",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Frozen Sweet Corn",
+      "உறைந்த ஸ்வீட் கார்ன்",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "French Fries",
+      "ஃபிரெஞ்ச் ஃப்ரைஸ்",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Frozen Parotta",
+      "உறைந்த பரோட்டா",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "bread"
+    ],
+    [
+      "Frozen Chapati",
+      "உறைந்த சப்பாத்தி",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Veg Nuggets",
+      "வெஜ் நகெட்ஸ்",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Chicken Nuggets",
+      "சிக்கன் நகெட்ஸ்",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Frozen Momos",
+      "உறைந்த மோமோஸ்",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "pack"
+    ],
+    [
+      "Frozen Mixed Vegetables",
+      "உறைந்த கலவைக் காய்கறிகள்",
+      "grocery",
+      "Frozen foods",
+      "packet",
+      "bread"
+    ],
+    [
+      "Vanilla Ice Cream Tub",
+      "வெனிலா ஐஸ்கிரீம் டப்",
+      "grocery",
+      "Frozen foods",
+      "box",
+      "pack"
+    ],
+    [
+      "Potato Chips",
+      "உருளைக்கிழங்கு சிப்ஸ்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "bread"
+    ],
+    [
+      "Banana Chips",
+      "வாழைக்காய் சிப்ஸ்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "bread"
+    ],
+    [
+      "Murukku",
+      "முறுக்கு",
+      "grocery",
+      "Snacks",
+      "packet",
+      "bread"
+    ],
+    [
+      "Mixture",
+      "மிக்சர்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "bread"
+    ],
+    [
+      "Ribbon Pakoda",
+      "ரிப்பன் பக்கோடா",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Kara Sev",
+      "காராசேவு",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Thattai",
+      "தட்டை",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Peanut Chikki",
+      "கடலை மிட்டாய்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Popcorn",
+      "பாப்கார்ன்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Corn Puffs",
+      "கார்ன் பஃப்ஸ்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Marie Biscuits",
+      "மேரி பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Glucose Biscuits",
+      "குளுக்கோஸ் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Milk Biscuits",
+      "பால் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Salt Biscuits",
+      "உப்பு பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Chocolate Cream Biscuits",
+      "சாக்லேட் கிரீம் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Digestive Biscuits",
+      "டைஜெஸ்டிவ் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Butter Cookies",
+      "பட்டர் குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Coconut Cookies",
+      "தேங்காய் குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Wafer Biscuits",
+      "வேஃபர் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Cashew Cookies",
+      "முந்திரி குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Tea Dust",
+      "டீ தூள்",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Leaf Tea",
+      "இலைத் தேயிலை",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Filter Coffee",
+      "ஃபில்டர் காபித்தூள்",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Instant Coffee",
+      "இன்ஸ்டன்ட் காபி",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Malt Drink Powder",
+      "மால்ட் பானப் பொடி",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Drinking Water",
+      "குடிநீர்",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Soda",
+      "சோடா",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Cola",
+      "கோலா",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Mango Drink",
+      "மாம்பழ பானம்",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Lemon Drink",
+      "எலுமிச்சை பானம்",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Bath Soap",
+      "குளியல் சோப்பு",
+      "grocery",
+      "Personal care",
+      "piece",
+      "soap"
+    ],
+    [
+      "Toothpaste",
+      "பற்பசை",
+      "grocery",
+      "Personal care",
+      "piece",
+      "soap"
+    ],
+    [
+      "Toothbrush",
+      "பல் துலக்கி",
+      "grocery",
+      "Personal care",
+      "piece",
+      "soap"
+    ],
+    [
+      "Shampoo",
+      "ஷாம்பு",
+      "grocery",
+      "Personal care",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Hair Oil",
+      "கூந்தல் எண்ணெய்",
+      "grocery",
+      "Personal care",
+      "bottle",
+      "oil"
+    ],
+    [
+      "Hand Wash",
+      "கை கழுவும் திரவம்",
+      "grocery",
+      "Personal care",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Talcum Powder",
+      "முகப் பவுடர்",
+      "grocery",
+      "Personal care",
+      "bottle",
+      "pack"
+    ],
+    [
+      "Sanitary Pads",
+      "சானிட்டரி நாப்கின்",
+      "grocery",
+      "Personal care",
+      "packet",
+      "pack"
+    ],
+    [
+      "Baby Diapers",
+      "குழந்தை டயப்பர்",
+      "grocery",
+      "Personal care",
+      "packet",
+      "pack"
+    ],
+    [
+      "Shaving Razor",
+      "சவரக் கத்தி",
+      "grocery",
+      "Personal care",
+      "piece",
+      "pack"
+    ],
+    [
+      "Laundry Soap",
+      "துணி சோப்பு",
+      "grocery",
+      "Cleaning",
+      "piece",
+      "soap"
+    ],
+    [
+      "Detergent Powder",
+      "சலவைத் தூள்",
+      "grocery",
+      "Cleaning",
+      "packet",
+      "soap"
+    ],
+    [
+      "Liquid Detergent",
+      "திரவ சலவை சோப்பு",
+      "grocery",
+      "Cleaning",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Dishwash Bar",
+      "பாத்திர சோப்பு",
+      "grocery",
+      "Cleaning",
+      "piece",
+      "soap"
+    ],
+    [
+      "Dishwash Liquid",
+      "பாத்திரம் கழுவும் திரவம்",
+      "grocery",
+      "Cleaning",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Scrub Pad",
+      "பாத்திரத் தேய்ப்பான்",
+      "grocery",
+      "Cleaning",
+      "piece",
+      "pack"
+    ],
+    [
+      "Floor Cleaner",
+      "தரை சுத்திகரிப்பான்",
+      "grocery",
+      "Cleaning",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Toilet Cleaner",
+      "கழிப்பறை சுத்திகரிப்பான்",
+      "grocery",
+      "Cleaning",
+      "bottle",
+      "oil"
+    ],
+    [
+      "Broom",
+      "துடைப்பம்",
+      "grocery",
+      "Cleaning",
+      "piece",
+      "pack"
+    ],
+    [
+      "Garbage Bags",
+      "குப்பைப் பைகள்",
+      "grocery",
+      "Cleaning",
+      "packet",
+      "pack"
+    ]
+  ],
+  "kirana_general": [
+    [
+      "Ponni Boiled Rice",
+      "பொன்னி புழுங்கல் அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Ponni Raw Rice",
+      "பொன்னி பச்சரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Idli Rice",
+      "இட்லி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Sona Masuri Rice",
+      "சோனா மசூரி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Basmati Rice",
+      "பாஸ்மதி அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Seeraga Samba Rice",
+      "சீரக சம்பா அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Broken Rice",
+      "குருணை அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Matta Rice",
+      "மட்டை அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Brown Rice",
+      "கைக்குத்தல் பழுப்பு அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "IR 20 Rice",
+      "ஐஆர் 20 அரிசி",
+      "grain",
+      "Rice",
+      "kg",
+      "rice"
+    ],
+    [
+      "Toor Dal",
+      "துவரம் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Chana Dal",
+      "கடலைப் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Moong Dal",
+      "பாசிப்பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Whole White Urad",
+      "வெள்ளை முழு உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Split White Urad",
+      "உடைத்த வெள்ளை உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Whole Black Urad",
+      "கருப்பு உளுந்து",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Masoor Dal",
+      "மசூர் பருப்பு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Green Gram",
+      "பச்சைப்பயறு",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Roasted Gram",
+      "பொட்டுக்கடலை",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Black Chickpeas",
+      "கருப்பு கொண்டைக்கடலை",
+      "grain",
+      "Pulses",
+      "kg",
+      "rice"
+    ],
+    [
+      "Wheat Flour",
+      "கோதுமை மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Maida",
+      "மைதா",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Rice Flour",
+      "அரிசி மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Gram Flour",
+      "கடலை மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Ragi Flour",
+      "கேழ்வரகு மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Corn Flour",
+      "சோள ஸ்டார்ச் மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Bajji Mix",
+      "பஜ்ஜி மாவு",
+      "grain",
+      "Flours",
+      "packet",
+      "rice"
+    ],
+    [
+      "Idiyappam Flour",
+      "இடியாப்ப மாவு",
+      "grain",
+      "Flours",
+      "packet",
+      "rice"
+    ],
+    [
+      "Puttu Flour",
+      "புட்டு மாவு",
+      "grain",
+      "Flours",
+      "packet",
+      "rice"
+    ],
+    [
+      "Multigrain Atta",
+      "பலதானிய மாவு",
+      "grain",
+      "Flours",
+      "kg",
+      "rice"
+    ],
+    [
+      "Semolina",
+      "ரவை",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "bread"
+    ],
+    [
+      "Wheat Rava",
+      "கோதுமை ரவை",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Vermicelli",
+      "சேமியா",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "bread"
+    ],
+    [
+      "Rice Sevai",
+      "அரிசி சேவை",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "bread"
+    ],
+    [
+      "White Poha",
+      "வெள்ளை அவல்",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Red Poha",
+      "சிவப்பு அவல்",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Sago",
+      "ஜவ்வரிசி",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Oats",
+      "ஓட்ஸ்",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Puffed Rice",
+      "பொரி",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "pack"
+    ],
+    [
+      "Ragi Vermicelli",
+      "கேழ்வரகு சேமியா",
+      "grocery",
+      "Breakfast staples",
+      "packet",
+      "bread"
+    ],
+    [
+      "Sugar",
+      "சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Jaggery",
+      "வெல்லம்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Jaggery",
+      "கருப்பட்டி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Country Sugar",
+      "நாட்டுச் சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Rock Salt",
+      "கல் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Iodised Salt",
+      "அயோடின் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "packet",
+      "spice"
+    ],
+    [
+      "Tamarind",
+      "புளி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Sugar Candy",
+      "கல்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Candy",
+      "பனங்கற்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Dry Coconut",
+      "கொப்பரைத் தேங்காய்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Sunflower Oil",
+      "சூரியகாந்தி எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Groundnut Oil",
+      "கடலை எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Sesame Oil",
+      "நல்லெண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Coconut Oil",
+      "தேங்காய் எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Palm Oil",
+      "பாமாயில்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Rice Bran Oil",
+      "அரிசித் தவிட்டு எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Mustard Oil",
+      "கடுகு எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Ghee",
+      "நெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Vanaspati",
+      "வனஸ்பதி",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "pack"
+    ],
+    [
+      "Soybean Oil",
+      "சோயா எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "packet",
+      "oil"
+    ],
+    [
+      "Mustard Seeds",
+      "கடுகு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cumin",
+      "சீரகம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Black Pepper",
+      "மிளகு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Fennel",
+      "சோம்பு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Fenugreek",
+      "வெந்தயம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Coriander Seeds",
+      "தனியா",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Dry Red Chilli",
+      "காய்ந்த மிளகாய்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Turmeric Fingers",
+      "விரலி மஞ்சள்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Carom Seeds",
+      "ஓமம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Poppy Seeds",
+      "கசகசா",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Turmeric Powder",
+      "மஞ்சள் தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chilli Powder",
+      "மிளகாய்த்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "pepper"
+    ],
+    [
+      "Coriander Powder",
+      "மல்லித்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Sambar Powder",
+      "சாம்பார் பொடி",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Rasam Powder",
+      "ரசப்பொடி",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Garam Masala",
+      "கரம் மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chicken Masala",
+      "சிக்கன் மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Biryani Masala",
+      "பிரியாணி மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Asafoetida Powder",
+      "பெருங்காயத் தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Pepper Powder",
+      "மிளகுத்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "pepper"
+    ],
+    [
+      "Urad Papad",
+      "உளுந்து அப்பளம்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "bread"
+    ],
+    [
+      "Rice Papad",
+      "அரிசி அப்பளம்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "bread"
+    ],
+    [
+      "Sago Fryums",
+      "ஜவ்வரிசி வடாம்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "bread"
+    ],
+    [
+      "Chilli Vathal",
+      "மோர் மிளகாய்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "spice"
+    ],
+    [
+      "Onion Vadagam",
+      "வெங்காய வடகம்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "pack"
+    ],
+    [
+      "Mango Pickle",
+      "மாங்காய் ஊறுகாய்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "spice"
+    ],
+    [
+      "Lime Pickle",
+      "எலுமிச்சை ஊறுகாய்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "spice"
+    ],
+    [
+      "Garlic Pickle",
+      "பூண்டு ஊறுகாய்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "spice"
+    ],
+    [
+      "Idli Podi",
+      "இட்லி பொடி",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "pack"
+    ],
+    [
+      "Tamarind Rice Mix",
+      "புளியோதரை பேஸ்ட்",
+      "grocery",
+      "Accompaniments",
+      "packet",
+      "bread"
+    ],
+    [
+      "Potato Chips",
+      "உருளைக்கிழங்கு சிப்ஸ்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "bread"
+    ],
+    [
+      "Banana Chips",
+      "வாழைக்காய் சிப்ஸ்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "bread"
+    ],
+    [
+      "Murukku",
+      "முறுக்கு",
+      "grocery",
+      "Snacks",
+      "packet",
+      "bread"
+    ],
+    [
+      "Mixture",
+      "மிக்சர்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "bread"
+    ],
+    [
+      "Ribbon Pakoda",
+      "ரிப்பன் பக்கோடா",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Kara Sev",
+      "காராசேவு",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Thattai",
+      "தட்டை",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Peanut Chikki",
+      "கடலை மிட்டாய்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Popcorn",
+      "பாப்கார்ன்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Corn Puffs",
+      "கார்ன் பஃப்ஸ்",
+      "grocery",
+      "Snacks",
+      "packet",
+      "pack"
+    ],
+    [
+      "Marie Biscuits",
+      "மேரி பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Glucose Biscuits",
+      "குளுக்கோஸ் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Milk Biscuits",
+      "பால் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Salt Biscuits",
+      "உப்பு பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Chocolate Cream Biscuits",
+      "சாக்லேட் கிரீம் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Digestive Biscuits",
+      "டைஜெஸ்டிவ் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Butter Cookies",
+      "பட்டர் குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Coconut Cookies",
+      "தேங்காய் குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Wafer Biscuits",
+      "வேஃபர் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Cashew Cookies",
+      "முந்திரி குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Tea Dust",
+      "டீ தூள்",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Leaf Tea",
+      "இலைத் தேயிலை",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Filter Coffee",
+      "ஃபில்டர் காபித்தூள்",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Instant Coffee",
+      "இன்ஸ்டன்ட் காபி",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Malt Drink Powder",
+      "மால்ட் பானப் பொடி",
+      "beverage",
+      "Drinks",
+      "packet",
+      "drink"
+    ],
+    [
+      "Drinking Water",
+      "குடிநீர்",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Soda",
+      "சோடா",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Cola",
+      "கோலா",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Mango Drink",
+      "மாம்பழ பானம்",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Lemon Drink",
+      "எலுமிச்சை பானம்",
+      "beverage",
+      "Drinks",
+      "bottle",
+      "drink"
+    ],
+    [
+      "Laundry Soap",
+      "துணி சோப்பு",
+      "grocery",
+      "Cleaning",
+      "piece",
+      "soap"
+    ],
+    [
+      "Detergent Powder",
+      "சலவைத் தூள்",
+      "grocery",
+      "Cleaning",
+      "packet",
+      "soap"
+    ],
+    [
+      "Liquid Detergent",
+      "திரவ சலவை சோப்பு",
+      "grocery",
+      "Cleaning",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Dishwash Bar",
+      "பாத்திர சோப்பு",
+      "grocery",
+      "Cleaning",
+      "piece",
+      "soap"
+    ],
+    [
+      "Dishwash Liquid",
+      "பாத்திரம் கழுவும் திரவம்",
+      "grocery",
+      "Cleaning",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Scrub Pad",
+      "பாத்திரத் தேய்ப்பான்",
+      "grocery",
+      "Cleaning",
+      "piece",
+      "pack"
+    ],
+    [
+      "Floor Cleaner",
+      "தரை சுத்திகரிப்பான்",
+      "grocery",
+      "Cleaning",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Toilet Cleaner",
+      "கழிப்பறை சுத்திகரிப்பான்",
+      "grocery",
+      "Cleaning",
+      "bottle",
+      "oil"
+    ],
+    [
+      "Broom",
+      "துடைப்பம்",
+      "grocery",
+      "Cleaning",
+      "piece",
+      "pack"
+    ],
+    [
+      "Garbage Bags",
+      "குப்பைப் பைகள்",
+      "grocery",
+      "Cleaning",
+      "packet",
+      "pack"
+    ],
+    [
+      "Bath Soap",
+      "குளியல் சோப்பு",
+      "grocery",
+      "Personal care",
+      "piece",
+      "soap"
+    ],
+    [
+      "Toothpaste",
+      "பற்பசை",
+      "grocery",
+      "Personal care",
+      "piece",
+      "soap"
+    ],
+    [
+      "Toothbrush",
+      "பல் துலக்கி",
+      "grocery",
+      "Personal care",
+      "piece",
+      "soap"
+    ],
+    [
+      "Shampoo",
+      "ஷாம்பு",
+      "grocery",
+      "Personal care",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Hair Oil",
+      "கூந்தல் எண்ணெய்",
+      "grocery",
+      "Personal care",
+      "bottle",
+      "oil"
+    ],
+    [
+      "Hand Wash",
+      "கை கழுவும் திரவம்",
+      "grocery",
+      "Personal care",
+      "bottle",
+      "soap"
+    ],
+    [
+      "Talcum Powder",
+      "முகப் பவுடர்",
+      "grocery",
+      "Personal care",
+      "bottle",
+      "pack"
+    ],
+    [
+      "Sanitary Pads",
+      "சானிட்டரி நாப்கின்",
+      "grocery",
+      "Personal care",
+      "packet",
+      "pack"
+    ],
+    [
+      "Baby Diapers",
+      "குழந்தை டயப்பர்",
+      "grocery",
+      "Personal care",
+      "packet",
+      "pack"
+    ],
+    [
+      "Shaving Razor",
+      "சவரக் கத்தி",
+      "grocery",
+      "Personal care",
+      "piece",
+      "pack"
+    ],
+    [
+      "Matchbox",
+      "தீப்பெட்டி",
+      "other",
+      "Household",
+      "box",
+      "pack"
+    ],
+    [
+      "Candle",
+      "மெழுகுவர்த்தி",
+      "other",
+      "Household",
+      "piece",
+      "pack"
+    ],
+    [
+      "Mosquito Coil",
+      "கொசுவர்த்தி",
+      "other",
+      "Household",
+      "box",
+      "pack"
+    ],
+    [
+      "AA Battery",
+      "ஏஏ பேட்டரி",
+      "other",
+      "Household",
+      "piece",
+      "pack"
+    ],
+    [
+      "LED Bulb",
+      "எல்இடி பல்பு",
+      "other",
+      "Household",
+      "piece",
+      "pack"
+    ],
+    [
+      "Ballpoint Pen",
+      "பால் பாயிண்ட் பேனா",
+      "other",
+      "Household",
+      "piece",
+      "pack"
+    ],
+    [
+      "Notebook",
+      "நோட்டு",
+      "other",
+      "Household",
+      "piece",
+      "pack"
+    ],
+    [
+      "Paper Cups",
+      "காகிதக் குவளைகள்",
+      "other",
+      "Household",
+      "packet",
+      "pack"
+    ],
+    [
+      "Tissue Paper",
+      "டிஷ்யூ பேப்பர்",
+      "other",
+      "Household",
+      "packet",
+      "pack"
+    ],
+    [
+      "Aluminium Foil",
+      "அலுமினிய ஃபாயில்",
+      "other",
+      "Household",
+      "piece",
+      "pack"
+    ]
+  ],
+  "dairy_bakery": [
+    [
+      "Toned Milk",
+      "டோன்டு பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Full Cream Milk",
+      "முழுக் கொழுப்பு பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Cow Milk",
+      "பசும்பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Buffalo Milk",
+      "எருமைப்பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Skimmed Milk",
+      "கொழுப்பு நீக்கிய பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Standardised Milk",
+      "நிலைப்படுத்தப்பட்ட பால்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "Milk Powder",
+      "பால் பவுடர்",
+      "dairy",
+      "Milk and eggs",
+      "packet",
+      "milk"
+    ],
+    [
+      "White Egg",
+      "வெள்ளை முட்டை",
+      "dairy",
+      "Milk and eggs",
+      "piece",
+      "egg"
+    ],
+    [
+      "Country Chicken Egg",
+      "நாட்டுக்கோழி முட்டை",
+      "dairy",
+      "Milk and eggs",
+      "piece",
+      "egg"
+    ],
+    [
+      "Brown Egg",
+      "பழுப்பு முட்டை",
+      "dairy",
+      "Milk and eggs",
+      "piece",
+      "egg"
+    ],
+    [
+      "Duck Egg",
+      "வாத்து முட்டை",
+      "dairy",
+      "Eggs and dairy",
+      "piece",
+      "egg"
+    ],
+    [
+      "Quail Eggs",
+      "காடை முட்டைகள்",
+      "dairy",
+      "Eggs and dairy",
+      "dozen",
+      "egg"
+    ],
+    [
+      "White Eggs (30)",
+      "வெள்ளை முட்டைகள் (30)",
+      "dairy",
+      "Eggs and dairy",
+      "tray",
+      "egg"
+    ],
+    [
+      "Country Eggs (6)",
+      "நாட்டு முட்டைகள் (6)",
+      "dairy",
+      "Eggs and dairy",
+      "half_dozen",
+      "egg"
+    ],
+    [
+      "Double Toned Milk",
+      "டபுள் டோன்டு பால்",
+      "dairy",
+      "Eggs and dairy",
+      "litre",
+      "milk"
+    ],
+    [
+      "Lactose Free Milk",
+      "லாக்டோஸ் இல்லாத பால்",
+      "dairy",
+      "Eggs and dairy",
+      "litre",
+      "milk"
+    ],
+    [
+      "Goat Milk",
+      "ஆட்டுப்பால்",
+      "dairy",
+      "Eggs and dairy",
+      "litre",
+      "milk"
+    ],
+    [
+      "Cow Ghee",
+      "பசு நெய்",
+      "dairy",
+      "Eggs and dairy",
+      "ml",
+      "oil"
+    ],
+    [
+      "Buffalo Ghee",
+      "எருமை நெய்",
+      "dairy",
+      "Eggs and dairy",
+      "ml",
+      "oil"
+    ],
+    [
+      "Milk Khoa",
+      "பால்கோவா",
+      "dairy",
+      "Eggs and dairy",
+      "box",
+      "milk"
+    ],
+    [
+      "Curd",
+      "தயிர்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Buttermilk",
+      "மோர்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "oil"
+    ],
+    [
+      "Paneer",
+      "பனீர்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Salted Butter",
+      "உப்பு வெண்ணெய்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "oil"
+    ],
+    [
+      "Unsalted Butter",
+      "உப்பில்லா வெண்ணெய்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "oil"
+    ],
+    [
+      "Cheese Slices",
+      "சீஸ் துண்டுகள்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Mozzarella Cheese",
+      "மொசரெல்லா சீஸ்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Fresh Cream",
+      "ஃப்ரெஷ் கிரீம்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Condensed Milk",
+      "சுண்டிய இனிப்புப் பால்",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Sweet Lassi",
+      "இனிப்பு லஸ்ஸி",
+      "dairy",
+      "Dairy",
+      "packet",
+      "milk"
+    ],
+    [
+      "Cheddar Cheese",
+      "செடார் சீஸ்",
+      "dairy",
+      "Cheese and yoghurt",
+      "packet",
+      "milk"
+    ],
+    [
+      "Cheese Cubes",
+      "சீஸ் கட்டிகள்",
+      "dairy",
+      "Cheese and yoghurt",
+      "box",
+      "milk"
+    ],
+    [
+      "Cheese Spread",
+      "சீஸ் ஸ்பிரெட்",
+      "dairy",
+      "Cheese and yoghurt",
+      "box",
+      "milk"
+    ],
+    [
+      "Cream Cheese",
+      "கிரீம் சீஸ்",
+      "dairy",
+      "Cheese and yoghurt",
+      "box",
+      "milk"
+    ],
+    [
+      "Hung Curd",
+      "வடிகட்டிய தயிர்",
+      "dairy",
+      "Cheese and yoghurt",
+      "packet",
+      "milk"
+    ],
+    [
+      "Greek Yoghurt",
+      "கிரீக் யோகர்ட்",
+      "dairy",
+      "Cheese and yoghurt",
+      "piece",
+      "milk"
+    ],
+    [
+      "Mango Yoghurt",
+      "மாம்பழ யோகர்ட்",
+      "dairy",
+      "Cheese and yoghurt",
+      "piece",
+      "milk"
+    ],
+    [
+      "Strawberry Yoghurt",
+      "ஸ்ட்ராபெர்ரி யோகர்ட்",
+      "dairy",
+      "Cheese and yoghurt",
+      "piece",
+      "milk"
+    ],
+    [
+      "Whipping Cream",
+      "விப்பிங் கிரீம்",
+      "dairy",
+      "Cheese and yoghurt",
+      "packet",
+      "milk"
+    ],
+    [
+      "Spiced Buttermilk",
+      "நீர் மோர்",
+      "dairy",
+      "Cheese and yoghurt",
+      "packet",
+      "oil"
+    ],
+    [
+      "Vanilla Milk",
+      "வெனிலா பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Chocolate Milk",
+      "சாக்லேட் பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Strawberry Milk",
+      "ஸ்ட்ராபெர்ரி பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Mango Milk",
+      "மாம்பழ பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Pistachio Milk",
+      "பிஸ்தா பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Rose Milk",
+      "ரோஸ் பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Badam Milk",
+      "பாதாம் பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Saffron Milk",
+      "குங்குமப்பூ பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Cold Coffee Milk",
+      "குளிர் காபி பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "Cardamom Milk",
+      "ஏலக்காய் பால்",
+      "dairy",
+      "Flavoured milk",
+      "ml",
+      "milk"
+    ],
+    [
+      "White Bread",
+      "வெள்ளை பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Whole Wheat Bread",
+      "கோதுமை பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Brown Bread",
+      "பிரவுன் பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Milk Bread",
+      "மில்க் பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Multigrain Bread",
+      "பலதானிய பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Fruit Bread",
+      "பழ பிரெட்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Pav Buns",
+      "பாவ் பன்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Burger Buns",
+      "பர்கர் பன்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Pizza Base",
+      "பீட்சா பேஸ்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Rusk",
+      "ரஸ்க்",
+      "bakery",
+      "Bread",
+      "packet",
+      "bread"
+    ],
+    [
+      "Sweet Bun",
+      "இனிப்பு பன்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Cream Bun",
+      "கிரீம் பன்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Coconut Bun",
+      "தேங்காய் பன்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Jam Bun",
+      "ஜாம் பன்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Butter Bun",
+      "பட்டர் பன்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Fruit Bun",
+      "பழ பன்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Garlic Bread",
+      "பூண்டு பிரெட்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Croissant",
+      "குரோசான்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Chocolate Doughnut",
+      "சாக்லேட் டோனட்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Honey Cake",
+      "தேன் கேக்",
+      "bakery",
+      "Buns and pastries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Veg Puff",
+      "வெஜ் பஃப்",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Egg Puff",
+      "முட்டை பஃப்",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Chicken Puff",
+      "சிக்கன் பஃப்",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Paneer Puff",
+      "பனீர் பஃப்",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Mushroom Puff",
+      "காளான் பஃப்",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Veg Samosa",
+      "காய்கறி சமோசா",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Onion Samosa",
+      "வெங்காய சமோசா",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Veg Cutlet",
+      "வெஜ் கட்லெட்",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Chicken Roll",
+      "சிக்கன் ரோல்",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Bread Omelette",
+      "பிரெட் ஆம்லெட்",
+      "bakery",
+      "Savouries",
+      "piece",
+      "bread"
+    ],
+    [
+      "Brownie",
+      "பிரவுனி",
+      "bakery",
+      "Bakery sweets",
+      "piece",
+      "bread"
+    ],
+    [
+      "Jam Roll",
+      "ஜாம் ரோல்",
+      "bakery",
+      "Bakery sweets",
+      "piece",
+      "bread"
+    ],
+    [
+      "Cream Roll",
+      "கிரீம் ரோல்",
+      "bakery",
+      "Bakery sweets",
+      "piece",
+      "bread"
+    ],
+    [
+      "Palkova Bun",
+      "பால்கோவா பன்",
+      "bakery",
+      "Bakery sweets",
+      "piece",
+      "bread"
+    ],
+    [
+      "Plum Cake",
+      "பிளம் கேக்",
+      "bakery",
+      "Bakery sweets",
+      "box",
+      "bread"
+    ],
+    [
+      "Tea Cake",
+      "டீ கேக்",
+      "bakery",
+      "Bakery sweets",
+      "packet",
+      "bread"
+    ],
+    [
+      "Butter Cake",
+      "பட்டர் கேக்",
+      "bakery",
+      "Bakery sweets",
+      "packet",
+      "bread"
+    ],
+    [
+      "Carrot Cake",
+      "கேரட் கேக்",
+      "bakery",
+      "Bakery sweets",
+      "box",
+      "bread"
+    ],
+    [
+      "Banana Cake",
+      "வாழைப்பழ கேக்",
+      "bakery",
+      "Bakery sweets",
+      "packet",
+      "bread"
+    ],
+    [
+      "Cheesecake Slice",
+      "சீஸ்கேக் துண்டு",
+      "bakery",
+      "Bakery sweets",
+      "piece",
+      "bread"
+    ],
+    [
+      "Marie Biscuits",
+      "மேரி பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Glucose Biscuits",
+      "குளுக்கோஸ் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Milk Biscuits",
+      "பால் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Salt Biscuits",
+      "உப்பு பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Chocolate Cream Biscuits",
+      "சாக்லேட் கிரீம் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Digestive Biscuits",
+      "டைஜெஸ்டிவ் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Butter Cookies",
+      "பட்டர் குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Coconut Cookies",
+      "தேங்காய் குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Wafer Biscuits",
+      "வேஃபர் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Cashew Cookies",
+      "முந்திரி குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "packet",
+      "bread"
+    ],
+    [
+      "Black Forest Cake",
+      "பிளாக் ஃபாரஸ்ட் கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "White Forest Cake",
+      "ஒயிட் ஃபாரஸ்ட் கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Red Velvet Cake",
+      "ரெட் வெல்வெட் கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Chocolate Truffle Cake",
+      "சாக்லேட் ட்ரஃபிள் கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Pineapple Cake",
+      "அன்னாசி கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Butterscotch Cake",
+      "பட்டர்ஸ்காட்ச் கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Vanilla Cake",
+      "வெனிலா கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Chocolate Cake",
+      "சாக்லேட் கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Strawberry Cake",
+      "ஸ்ட்ராபெர்ரி கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Mango Cake",
+      "மாம்பழ கேக்",
+      "bakery",
+      "Whole cakes",
+      "box",
+      "bread"
+    ],
+    [
+      "Black Forest Cake Slice",
+      "பிளாக் ஃபாரஸ்ட் கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "White Forest Cake Slice",
+      "ஒயிட் ஃபாரஸ்ட் கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Red Velvet Cake Slice",
+      "ரெட் வெல்வெட் கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Chocolate Truffle Cake Slice",
+      "சாக்லேட் ட்ரஃபிள் கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Pineapple Cake Slice",
+      "அன்னாசி கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Butterscotch Cake Slice",
+      "பட்டர்ஸ்காட்ச் கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Vanilla Cake Slice",
+      "வெனிலா கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Chocolate Cake Slice",
+      "சாக்லேட் கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Strawberry Cake Slice",
+      "ஸ்ட்ராபெர்ரி கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Mango Cake Slice",
+      "மாம்பழ கேக் துண்டு",
+      "bakery",
+      "Cake slices",
+      "piece",
+      "bread"
+    ],
+    [
+      "Vanilla Cupcake",
+      "வெனிலா கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Chocolate Cupcake",
+      "சாக்லேட் கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Strawberry Cupcake",
+      "ஸ்ட்ராபெர்ரி கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Mango Cupcake",
+      "மாம்பழ கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Banana Cupcake",
+      "வாழைப்பழ கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Lemon Cupcake",
+      "எலுமிச்சை கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Red Velvet Cupcake",
+      "ரெட் வெல்வெட் கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Carrot Cupcake",
+      "கேரட் கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Coffee Cupcake",
+      "காபி கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Blueberry Cupcake",
+      "ப்ளூபெர்ரி கப் கேக்",
+      "bakery",
+      "Cupcakes",
+      "piece",
+      "bread"
+    ],
+    [
+      "Vanilla Ice Cream Cup",
+      "வெனிலா ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Chocolate Ice Cream Cup",
+      "சாக்லேட் ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Strawberry Ice Cream Cup",
+      "ஸ்ட்ராபெர்ரி ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Mango Ice Cream Cup",
+      "மாம்பழ ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Pistachio Ice Cream Cup",
+      "பிஸ்தா ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Butterscotch Ice Cream Cup",
+      "பட்டர்ஸ்காட்ச் ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "oil"
+    ],
+    [
+      "Blackcurrant Ice Cream Cup",
+      "பிளாக்கரண்ட் ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Coffee Ice Cream Cup",
+      "காபி ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Caramel Ice Cream Cup",
+      "கேரமல் ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Blueberry Ice Cream Cup",
+      "ப்ளூபெர்ரி ஐஸ்கிரீம் கப்",
+      "dairy",
+      "Ice cream",
+      "piece",
+      "milk"
+    ],
+    [
+      "Cocoa Powder",
+      "கோகோ தூள்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Baking Powder",
+      "பேக்கிங் பவுடர்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Baking Soda",
+      "சமையல் சோடா",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Dry Yeast",
+      "உலர் ஈஸ்ட்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Chocolate Chips",
+      "சாக்லேட் சிப்ஸ்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Tutti Frutti",
+      "டூட்டி ஃப்ரூட்டி",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Desiccated Coconut",
+      "உலர் தேங்காய்த் துருவல்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Almond Flour",
+      "பாதாம் மாவு",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Icing Sugar",
+      "ஐசிங் சர்க்கரை",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Custard Powder",
+      "கஸ்டர்ட் பவுடர்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ]
+  ],
+  "dry_fruits_spices": [
+    [
+      "Almonds",
+      "பாதாம்",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Whole Cashews",
+      "முழு முந்திரி",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Pistachios",
+      "பிஸ்தா",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Walnut Kernels",
+      "வால்நட் பருப்பு",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Raw Peanuts",
+      "பச்சை வேர்க்கடலை",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Hazelnuts",
+      "ஹேசல்நட்",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Pecans",
+      "பீக்கன் பருப்பு",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Macadamia Nuts",
+      "மக்கடாமியா பருப்பு",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Brazil Nuts",
+      "பிரேசில் பருப்பு",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Pine Nuts",
+      "பைன் பருப்பு",
+      "dry_fruit",
+      "Nuts",
+      "gram",
+      "nut"
+    ],
+    [
+      "Broken Cashews",
+      "உடைந்த முந்திரி",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Cashew Splits",
+      "பாதி முந்திரி",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Cashew W240",
+      "முந்திரி டபிள்யூ 240",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Cashew W320",
+      "முந்திரி டபிள்யூ 320",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Mamra Almonds",
+      "மாம்ரா பாதாம்",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "California Almonds",
+      "கலிஃபோர்னியா பாதாம்",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Almond Flakes",
+      "பாதாம் துருவல்",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Pistachio Kernels",
+      "தோல் நீக்கிய பிஸ்தா",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Walnuts in Shell",
+      "ஓட்டுடன் வால்நட்",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Blanched Almonds",
+      "தோல் நீக்கிய பாதாம்",
+      "dry_fruit",
+      "Nut varieties",
+      "gram",
+      "nut"
+    ],
+    [
+      "Golden Raisins",
+      "மஞ்சள் உலர் திராட்சை",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "berry"
+    ],
+    [
+      "Black Raisins",
+      "கருப்பு உலர் திராட்சை",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "berry"
+    ],
+    [
+      "Seedless Dates",
+      "விதையில்லா பேரீச்சை",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "berry"
+    ],
+    [
+      "Dried Figs",
+      "உலர் அத்திப்பழம்",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Apricots",
+      "உலர் ஆப்ரிகாட்",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "nut"
+    ],
+    [
+      "Prunes",
+      "உலர் பிளம்ஸ்",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Cranberries",
+      "உலர் கிரான்பெர்ரி",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Blueberries",
+      "உலர் ப்ளூபெர்ரி",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dry Dates",
+      "உலர் பேரீச்சை",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "berry"
+    ],
+    [
+      "Dried Cherries",
+      "உலர் செர்ரி",
+      "dry_fruit",
+      "Dried fruits",
+      "gram",
+      "nut"
+    ],
+    [
+      "Medjool Dates",
+      "மெட்ஜூல் பேரீச்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Ajwa Dates",
+      "அஜ்வா பேரீச்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Kimia Dates",
+      "கிமியா பேரீச்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Sukkari Dates",
+      "சுக்கரி பேரீச்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Safawi Dates",
+      "சஃபாவி பேரீச்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Mabroom Dates",
+      "மப்ரூம் பேரீச்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Khudri Dates",
+      "குத்ரி பேரீச்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Green Raisins",
+      "பச்சை உலர் திராட்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Munakka Raisins",
+      "விதையுள்ள முநக்கா திராட்சை",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "berry"
+    ],
+    [
+      "Dried Blackcurrants",
+      "உலர் பிளாக் கரண்ட்",
+      "dry_fruit",
+      "Dates and raisins",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Mango",
+      "உலர் மாம்பழம்",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Pineapple",
+      "உலர் அன்னாசி",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Kiwi",
+      "உலர் கிவி",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Papaya",
+      "உலர் பப்பாளி",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Strawberry",
+      "உலர் ஸ்ட்ராபெர்ரி",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Amla",
+      "உலர் நெல்லி",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Apple",
+      "உலர் ஆப்பிள்",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Jackfruit",
+      "உலர் பலாப்பழம்",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Banana",
+      "உலர் வாழைப்பழம்",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Dried Mulberry",
+      "உலர் மல்பெர்ரி",
+      "dry_fruit",
+      "Dried produce",
+      "gram",
+      "nut"
+    ],
+    [
+      "Pumpkin Seeds",
+      "பூசணி விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Sunflower Seeds",
+      "சூரியகாந்தி விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Flax Seeds",
+      "ஆளிவிதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Chia Seeds",
+      "சியா விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Basil Seeds",
+      "சப்ஜா விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Watermelon Seeds",
+      "தர்பூசணி விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Muskmelon Seeds",
+      "முலாம்பழ விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "White Sesame",
+      "வெள்ளை எள்",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Black Sesame",
+      "கருப்பு எள்",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Halim Seeds",
+      "ஹலீம் விதை",
+      "dry_fruit",
+      "Edible seeds",
+      "gram",
+      "nut"
+    ],
+    [
+      "Salted Cashews",
+      "உப்பு முந்திரி",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Pepper Cashews",
+      "மிளகு முந்திரி",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Honey Almonds",
+      "தேன் பாதாம்",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Roasted Almonds",
+      "வறுத்த பாதாம்",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Salted Pistachios",
+      "உப்பு பிஸ்தா",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Roasted Peanuts",
+      "வறுத்த வேர்க்கடலை",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Masala Peanuts",
+      "மசாலா வேர்க்கடலை",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Roasted Makhana",
+      "வறுத்த மக்கானா",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Trail Mix",
+      "நட்ஸ் உலர் பழக் கலவை",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Mixed Seeds",
+      "கலப்பு விதைகள்",
+      "dry_fruit",
+      "Roasted snacks",
+      "packet",
+      "nut"
+    ],
+    [
+      "Mustard Seeds",
+      "கடுகு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cumin",
+      "சீரகம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Black Pepper",
+      "மிளகு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Fennel",
+      "சோம்பு",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Fenugreek",
+      "வெந்தயம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Coriander Seeds",
+      "தனியா",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Dry Red Chilli",
+      "காய்ந்த மிளகாய்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Turmeric Fingers",
+      "விரலி மஞ்சள்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Carom Seeds",
+      "ஓமம்",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Poppy Seeds",
+      "கசகசா",
+      "spice",
+      "Whole spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Green Cardamom",
+      "ஏலக்காய்",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cloves",
+      "கிராம்பு",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cinnamon",
+      "பட்டை",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Bay Leaf",
+      "பிரியாணி இலை",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Star Anise",
+      "அன்னாசிப்பூ",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Nutmeg",
+      "ஜாதிக்காய்",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Mace",
+      "ஜாதிப்பத்திரி",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Stone Flower",
+      "கல்பாசி",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Black Cardamom",
+      "கருப்பு ஏலக்காய்",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Dry Ginger",
+      "சுக்கு",
+      "spice",
+      "Aromatic spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Saffron",
+      "குங்குமப்பூ",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "White Pepper",
+      "வெள்ளை மிளகு",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Long Pepper",
+      "திப்பிலி",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Black Cumin Shahi Jeera",
+      "ஷாஹி சீரகம்",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Nigella Seeds",
+      "கருஞ்சீரகம்",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Kashmiri Chilli",
+      "காஷ்மீர் மிளகாய்",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Byadgi Chilli",
+      "பேடகி மிளகாய்",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Round Chilli",
+      "குண்டு மிளகாய்",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Cubeb Pepper",
+      "வால் மிளகு",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Dried Fenugreek Leaves",
+      "கசூரி மேத்தி",
+      "spice",
+      "Specialty spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cumin Powder",
+      "சீரகத்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Fennel Powder",
+      "சோம்புத்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Dry Ginger Powder",
+      "சுக்குத்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cardamom Powder",
+      "ஏலக்காய்த்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Cinnamon Powder",
+      "பட்டைத்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Clove Powder",
+      "கிராம்புத்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Nutmeg Powder",
+      "ஜாதிக்காய்த்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "White Pepper Powder",
+      "வெள்ளை மிளகுத்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Fenugreek Powder",
+      "வெந்தயத்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "spice"
+    ],
+    [
+      "Kashmiri Chilli Powder",
+      "காஷ்மீர் மிளகாய்த்தூள்",
+      "spice",
+      "Ground spices",
+      "gram",
+      "pepper"
+    ],
+    [
+      "Turmeric Powder",
+      "மஞ்சள் தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chilli Powder",
+      "மிளகாய்த்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "pepper"
+    ],
+    [
+      "Coriander Powder",
+      "மல்லித்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Sambar Powder",
+      "சாம்பார் பொடி",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Rasam Powder",
+      "ரசப்பொடி",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Garam Masala",
+      "கரம் மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chicken Masala",
+      "சிக்கன் மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Biryani Masala",
+      "பிரியாணி மசாலா",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Asafoetida Powder",
+      "பெருங்காயத் தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "spice"
+    ],
+    [
+      "Pepper Powder",
+      "மிளகுத்தூள்",
+      "spice",
+      "Spice powders",
+      "packet",
+      "pepper"
+    ],
+    [
+      "Mutton Masala",
+      "மட்டன் மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Fish Fry Masala",
+      "மீன் வறுவல் மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chaat Masala",
+      "சாட் மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chana Masala",
+      "சன்னா மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Pav Bhaji Masala",
+      "பாவ் பாஜி மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Tandoori Masala",
+      "தந்தூரி மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Tea Masala",
+      "டீ மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Curry Masala",
+      "கறி மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Kulambu Powder",
+      "குழம்பு மிளகாய்த்தூள்",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Chicken 65 Masala",
+      "சிக்கன் 65 மசாலா",
+      "spice",
+      "Masala blends",
+      "packet",
+      "spice"
+    ],
+    [
+      "Cocoa Powder",
+      "கோகோ தூள்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Baking Powder",
+      "பேக்கிங் பவுடர்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Baking Soda",
+      "சமையல் சோடா",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Dry Yeast",
+      "உலர் ஈஸ்ட்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Chocolate Chips",
+      "சாக்லேட் சிப்ஸ்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Tutti Frutti",
+      "டூட்டி ஃப்ரூட்டி",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Desiccated Coconut",
+      "உலர் தேங்காய்த் துருவல்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Almond Flour",
+      "பாதாம் மாவு",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Icing Sugar",
+      "ஐசிங் சர்க்கரை",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Custard Powder",
+      "கஸ்டர்ட் பவுடர்",
+      "bakery",
+      "Baking ingredients",
+      "packet",
+      "bread"
+    ],
+    [
+      "Sugar",
+      "சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Jaggery",
+      "வெல்லம்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Jaggery",
+      "கருப்பட்டி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Country Sugar",
+      "நாட்டுச் சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Rock Salt",
+      "கல் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Iodised Salt",
+      "அயோடின் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "packet",
+      "spice"
+    ],
+    [
+      "Tamarind",
+      "புளி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Sugar Candy",
+      "கல்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Candy",
+      "பனங்கற்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Dry Coconut",
+      "கொப்பரைத் தேங்காய்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ]
+  ],
+  "meat_fish": [
+    [
+      "Whole Broiler Chicken",
+      "முழு பிராய்லர் கோழி",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Whole Country Chicken",
+      "முழு நாட்டுக்கோழி",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Duck",
+      "வாத்து",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Quail",
+      "காடை",
+      "meat_fish",
+      "Poultry",
+      "piece",
+      "meat"
+    ],
+    [
+      "Turkey",
+      "வான்கோழி",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Liver",
+      "கோழி ஈரல்",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Gizzard",
+      "கோழி இரைப்பை",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Feet",
+      "கோழி பாதம்",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Neck",
+      "கோழி கழுத்து",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Soup Bones",
+      "கோழி சூப் எலும்பு",
+      "meat_fish",
+      "Poultry",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Shoulder",
+      "ஆட்டுத் தோள்பட்டை",
+      "meat_fish",
+      "Goat meat",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Leg",
+      "ஆட்டுத் தொடை",
+      "meat_fish",
+      "Goat meat",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Ribs",
+      "ஆட்டு விலா",
+      "meat_fish",
+      "Goat meat",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Liver",
+      "ஆட்டு ஈரல்",
+      "meat_fish",
+      "Goat meat",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Kidney",
+      "ஆட்டு சிறுநீரகம்",
+      "meat_fish",
+      "Goat meat",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Brain",
+      "ஆட்டு மூளை",
+      "meat_fish",
+      "Goat meat",
+      "piece",
+      "meat"
+    ],
+    [
+      "Goat Trotters",
+      "ஆட்டுக்கால்",
+      "meat_fish",
+      "Goat meat",
+      "piece",
+      "meat"
+    ],
+    [
+      "Goat Head Meat",
+      "ஆட்டுத் தலைக்கறி",
+      "meat_fish",
+      "Goat meat",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Tripe",
+      "ஆட்டுக் குடல்",
+      "meat_fish",
+      "Goat meat",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Spleen",
+      "ஆட்டு மண்ணீரல்",
+      "meat_fish",
+      "Goat meat",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Breast",
+      "கோழி நெஞ்சுக்கறி",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Drumsticks",
+      "கோழி கீழ்க்கால்",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Wings",
+      "கோழி இறக்கை",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Thighs",
+      "கோழி தொடை",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Lollipop",
+      "சிக்கன் லாலிபாப்",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chicken Mince",
+      "கோழி கொத்துக்கறி",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Mince",
+      "ஆட்டு கொத்துக்கறி",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Soup Bones",
+      "ஆட்டு சூப் எலும்பு",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Lamb Chops",
+      "செம்மறி ஆட்டு சாப்ஸ்",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Lamb Mince",
+      "செம்மறி ஆட்டு கொத்துக்கறி",
+      "meat_fish",
+      "Meat cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Broiler Chicken Boneless",
+      "பிராய்லர் கோழி எலும்பில்லா கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Country Chicken Boneless",
+      "நாட்டுக்கோழி எலும்பில்லா கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Boneless",
+      "வெள்ளாடு எலும்பில்லா கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Lamb Boneless",
+      "செம்மறி ஆடு எலும்பில்லா கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Duck Boneless",
+      "வாத்து எலும்பில்லா கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Broiler Chicken Curry Cut",
+      "பிராய்லர் கோழி குழம்புக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Country Chicken Curry Cut",
+      "நாட்டுக்கோழி குழம்புக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Curry Cut",
+      "வெள்ளாடு குழம்புக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Lamb Curry Cut",
+      "செம்மறி ஆடு குழம்புக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Duck Curry Cut",
+      "வாத்து குழம்புக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Broiler Chicken Biryani Cut",
+      "பிராய்லர் கோழி பிரியாணிக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Country Chicken Biryani Cut",
+      "நாட்டுக்கோழி பிரியாணிக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Biryani Cut",
+      "வெள்ளாடு பிரியாணிக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Lamb Biryani Cut",
+      "செம்மறி ஆடு பிரியாணிக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Duck Biryani Cut",
+      "வாத்து பிரியாணிக்கறி",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Broiler Chicken Small Fry Cut",
+      "பிராய்லர் கோழி வறுவல் துண்டுகள்",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Country Chicken Small Fry Cut",
+      "நாட்டுக்கோழி வறுவல் துண்டுகள்",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Goat Small Fry Cut",
+      "வெள்ளாடு வறுவல் துண்டுகள்",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Lamb Small Fry Cut",
+      "செம்மறி ஆடு வறுவல் துண்டுகள்",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Duck Small Fry Cut",
+      "வாத்து வறுவல் துண்டுகள்",
+      "meat_fish",
+      "Fresh cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Seer Fish",
+      "வஞ்சிரம்",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Indian Mackerel",
+      "அயிலை",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Sardine",
+      "மத்தி",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Anchovy",
+      "நெத்திலி",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "White Pomfret",
+      "வெள்ளை வவ்வால்",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Black Pomfret",
+      "கருப்பு வவ்வால்",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Tuna",
+      "சூரை",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Barracuda",
+      "சீலா",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Threadfin Bream",
+      "சங்கரா",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Sea Bass",
+      "கொடுவா",
+      "meat_fish",
+      "Sea fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Red Snapper",
+      "சிவப்பு ஸ்னாப்பர்",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Grouper",
+      "கலவா",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Shark",
+      "சுறா",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Stingray",
+      "திருக்கை",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Ribbonfish",
+      "வாளை",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Mullet",
+      "மடவை",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Silver Belly",
+      "காரல்",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Trevally",
+      "பாறை மீன்",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Cobia",
+      "கடல் விரால்",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Milkfish",
+      "பால் மீன்",
+      "meat_fish",
+      "Coastal fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Rohu",
+      "ரோகு",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Catla",
+      "கட்லா",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Tilapia",
+      "திலேப்பியா",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Murrel",
+      "விரால் மீன்",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "fish"
+    ],
+    [
+      "Pangasius",
+      "பங்காசியஸ்",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Pearl Spot",
+      "கரிமீன்",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Grass Carp",
+      "புல் கெண்டை",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Silver Carp",
+      "வெள்ளிக் கெண்டை",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Mrigal",
+      "மிர்கால்",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "Common Carp",
+      "சாதா கெண்டை",
+      "meat_fish",
+      "Freshwater fish",
+      "kg",
+      "meat"
+    ],
+    [
+      "White Prawns",
+      "வெள்ளை இறால்",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Tiger Prawns",
+      "புலி இறால்",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Small Prawns",
+      "சிறிய இறால்",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Freshwater Prawns",
+      "ஆற்று இறால்",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Blue Crab",
+      "நீல நண்டு",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Mud Crab",
+      "சேற்று நண்டு",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Squid",
+      "கணவாய்",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Cuttlefish",
+      "கடம்பா",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Lobster",
+      "சிங்கி இறால்",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "meat"
+    ],
+    [
+      "Mussels",
+      "சிப்பி மட்டி",
+      "meat_fish",
+      "Seafood",
+      "kg",
+      "meat"
+    ],
+    [
+      "Peeled Prawns",
+      "தோல் நீக்கிய இறால்",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Deveined Tiger Prawns",
+      "நரம்பு நீக்கிய புலி இறால்",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Crab Meat",
+      "நண்டுச் சதை",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Squid Rings",
+      "கணவாய் வளையங்கள்",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Cleaned Blue Crab",
+      "சுத்தம் செய்த நீல நண்டு",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Cleaned Anchovies",
+      "சுத்தம் செய்த நெத்திலி",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "meat"
+    ],
+    [
+      "Sea Bass Fillet",
+      "கொடுவா எலும்பில்லாத துண்டு",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Basa Fillet",
+      "பாசா மீன் ஃபில்லே",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "meat"
+    ],
+    [
+      "Tuna Cubes",
+      "சூரை மீன் க்யூப்ஸ்",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Shark Mince",
+      "சுறா கொத்துக்கறி",
+      "meat_fish",
+      "Prepared seafood",
+      "kg",
+      "fish"
+    ],
+    [
+      "Seer Fish Steaks",
+      "வஞ்சிரம் வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Tuna Steaks",
+      "சூரை வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Sea Bass Steaks",
+      "கொடுவா வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Red Snapper Steaks",
+      "சிவப்பு ஸ்னாப்பர் வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Grouper Steaks",
+      "கலவா வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Cobia Steaks",
+      "கடல் விரால் வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Rohu Steaks",
+      "ரோகு வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Catla Steaks",
+      "கட்லா வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Murrel Steaks",
+      "விரால் மீன் வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Pangasius Steaks",
+      "பங்காசியஸ் வட்டத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Seer Fish Curry Cut",
+      "வஞ்சிரம் குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Tuna Curry Cut",
+      "சூரை குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Sea Bass Curry Cut",
+      "கொடுவா குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Red Snapper Curry Cut",
+      "சிவப்பு ஸ்னாப்பர் குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Grouper Curry Cut",
+      "கலவா குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Cobia Curry Cut",
+      "கடல் விரால் குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Rohu Curry Cut",
+      "ரோகு குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Catla Curry Cut",
+      "கட்லா குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Murrel Curry Cut",
+      "விரால் மீன் குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "fish"
+    ],
+    [
+      "Pangasius Curry Cut",
+      "பங்காசியஸ் குழம்புத் துண்டுகள்",
+      "meat_fish",
+      "Fish cuts",
+      "kg",
+      "meat"
+    ],
+    [
+      "Dry Anchovy",
+      "நெத்திலி கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "fish"
+    ],
+    [
+      "Dry Sardine",
+      "மத்தி கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "fish"
+    ],
+    [
+      "Dry Seer Fish",
+      "வஞ்சிரம் கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "fish"
+    ],
+    [
+      "Dry Shark",
+      "சுறா கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "fish"
+    ],
+    [
+      "Dry Prawns",
+      "இறால் கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "fish"
+    ],
+    [
+      "Dry Mackerel",
+      "அயிலை கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "fish"
+    ],
+    [
+      "Dry Ribbonfish",
+      "வாளை கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "fish"
+    ],
+    [
+      "Dry Bombay Duck",
+      "பம்பாய் டக் கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "meat"
+    ],
+    [
+      "Dry Tuna",
+      "சூரை கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "fish"
+    ],
+    [
+      "Dry Silver Belly",
+      "காரல் கருவாடு",
+      "meat_fish",
+      "Dried seafood",
+      "gram",
+      "meat"
+    ],
+    [
+      "Pepper Marinated Chicken Breast",
+      "மிளகு மசாலா தடவிய கோழி நெஞ்சுக்கறி",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Pepper Marinated Chicken Drumsticks",
+      "மிளகு மசாலா தடவிய கோழி கீழ்க்கால்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Pepper Marinated Chicken Wings",
+      "மிளகு மசாலா தடவிய கோழி இறக்கை",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Pepper Marinated Chicken Thighs",
+      "மிளகு மசாலா தடவிய கோழி தொடை",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Pepper Marinated Chicken Lollipop",
+      "மிளகு மசாலா தடவிய சிக்கன் லாலிபாப்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Pepper Marinated White Prawns",
+      "மிளகு மசாலா தடவிய வெள்ளை இறால்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "fish"
+    ],
+    [
+      "Pepper Marinated Seer Fish",
+      "மிளகு மசாலா தடவிய வஞ்சிரம்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "fish"
+    ],
+    [
+      "Pepper Marinated Indian Mackerel",
+      "மிளகு மசாலா தடவிய அயிலை",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "fish"
+    ],
+    [
+      "Pepper Marinated Squid Rings",
+      "மிளகு மசாலா தடவிய கணவாய் வளையங்கள்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "fish"
+    ],
+    [
+      "Pepper Marinated Quail",
+      "மிளகு மசாலா தடவிய காடை",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chilli Marinated Chicken Breast",
+      "மிளகாய் மசாலா தடவிய கோழி நெஞ்சுக்கறி",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chilli Marinated Chicken Drumsticks",
+      "மிளகாய் மசாலா தடவிய கோழி கீழ்க்கால்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chilli Marinated Chicken Wings",
+      "மிளகாய் மசாலா தடவிய கோழி இறக்கை",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chilli Marinated Chicken Thighs",
+      "மிளகாய் மசாலா தடவிய கோழி தொடை",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chilli Marinated Chicken Lollipop",
+      "மிளகாய் மசாலா தடவிய சிக்கன் லாலிபாப்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ],
+    [
+      "Chilli Marinated White Prawns",
+      "மிளகாய் மசாலா தடவிய வெள்ளை இறால்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "fish"
+    ],
+    [
+      "Chilli Marinated Seer Fish",
+      "மிளகாய் மசாலா தடவிய வஞ்சிரம்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "fish"
+    ],
+    [
+      "Chilli Marinated Indian Mackerel",
+      "மிளகாய் மசாலா தடவிய அயிலை",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "fish"
+    ],
+    [
+      "Chilli Marinated Squid Rings",
+      "மிளகாய் மசாலா தடவிய கணவாய் வளையங்கள்",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "fish"
+    ],
+    [
+      "Chilli Marinated Quail",
+      "மிளகாய் மசாலா தடவிய காடை",
+      "meat_fish",
+      "Marinated items",
+      "kg",
+      "meat"
+    ]
+  ],
+  "flower_pooja": [
+    [
+      "Jasmine",
+      "மல்லிகைப்பூ",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Mullai",
+      "முல்லைப்பூ",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Jathi Malli",
+      "ஜாதி மல்லி",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Kanakambaram",
+      "கனகாம்பரம்",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Tuberose",
+      "சம்பங்கி",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Yellow Chrysanthemum",
+      "மஞ்சள் சாமந்தி",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "White Chrysanthemum",
+      "வெள்ளை சாமந்தி",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Orange Marigold",
+      "ஆரஞ்சு செண்டுமல்லி",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Yellow Marigold",
+      "மஞ்சள் செண்டுமல்லி",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Paneer Rose",
+      "பன்னீர் ரோஜா",
+      "flower",
+      "Loose flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Red Lotus",
+      "சிவப்புத் தாமரை",
+      "flower",
+      "Worship flowers",
+      "piece",
+      "flower"
+    ],
+    [
+      "White Lotus",
+      "வெள்ளைத் தாமரை",
+      "flower",
+      "Worship flowers",
+      "piece",
+      "flower"
+    ],
+    [
+      "Hibiscus",
+      "செம்பருத்தி",
+      "flower",
+      "Worship flowers",
+      "piece",
+      "flower"
+    ],
+    [
+      "Oleander",
+      "அரளிப்பூ",
+      "flower",
+      "Worship flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Crown Flower",
+      "எருக்கம்பூ",
+      "flower",
+      "Worship flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Butterfly Pea",
+      "சங்குப்பூ",
+      "flower",
+      "Worship flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Ixora",
+      "இட்லிப்பூ",
+      "flower",
+      "Worship flowers",
+      "gram",
+      "flower"
+    ],
+    [
+      "Champak",
+      "செண்பகப்பூ",
+      "flower",
+      "Worship flowers",
+      "piece",
+      "flower"
+    ],
+    [
+      "Screw Pine Flower",
+      "தாழம்பூ",
+      "flower",
+      "Worship flowers",
+      "piece",
+      "flower"
+    ],
+    [
+      "Manoranjitham",
+      "மனோரஞ்சிதம்",
+      "flower",
+      "Worship flowers",
+      "piece",
+      "flower"
+    ],
+    [
+      "Red Rose",
+      "சிவப்பு ரோஜா",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "White Rose",
+      "வெள்ளை ரோஜா",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Pink Rose",
+      "இளஞ்சிவப்பு ரோஜா",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Yellow Rose",
+      "மஞ்சள் ரோஜா",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Gerbera",
+      "ஜெர்பெரா",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Orchid",
+      "ஆர்க்கிட்",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Lily",
+      "லில்லி",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Carnation",
+      "கார்னேஷன்",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Sunflower",
+      "சூரியகாந்தி",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Dahlia",
+      "டேலியா",
+      "flower",
+      "Cut flowers",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Tulsi",
+      "துளசி",
+      "leafy",
+      "Sacred leaves",
+      "bunch",
+      "herb"
+    ],
+    [
+      "Bilva Leaves",
+      "வில்வ இலை",
+      "leafy",
+      "Sacred leaves",
+      "bunch",
+      "herb"
+    ],
+    [
+      "Bermuda Grass",
+      "அருகம்புல்",
+      "leafy",
+      "Sacred leaves",
+      "bunch",
+      "herb"
+    ],
+    [
+      "Mango Leaves",
+      "மாவிலை",
+      "leafy",
+      "Sacred leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Neem Leaves",
+      "வேப்பிலை",
+      "leafy",
+      "Sacred leaves",
+      "bunch",
+      "herb"
+    ],
+    [
+      "Betel Leaves",
+      "வெற்றிலை",
+      "leafy",
+      "Sacred leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Peepal Leaves",
+      "அரச இலை",
+      "leafy",
+      "Sacred leaves",
+      "bunch",
+      "leaf"
+    ],
+    [
+      "Darbha Grass",
+      "தர்ப்பைப் புல்",
+      "leafy",
+      "Sacred leaves",
+      "bundle",
+      "herb"
+    ],
+    [
+      "Banana Leaf",
+      "வாழை இலை",
+      "leafy",
+      "Sacred leaves",
+      "piece",
+      "leaf"
+    ],
+    [
+      "Lotus Leaf",
+      "தாமரை இலை",
+      "leafy",
+      "Sacred leaves",
+      "piece",
+      "leaf"
+    ],
+    [
+      "Jasmine String",
+      "மல்லிகைப்பூ சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Mullai String",
+      "முல்லைப்பூ சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Jathi Malli String",
+      "ஜாதி மல்லி சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Kanakambaram String",
+      "கனகாம்பரம் சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Tuberose String",
+      "சம்பங்கி சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Yellow Chrysanthemum String",
+      "மஞ்சள் சாமந்தி சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "White Chrysanthemum String",
+      "வெள்ளை சாமந்தி சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Orange Marigold String",
+      "ஆரஞ்சு செண்டுமல்லி சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Yellow Marigold String",
+      "மஞ்சள் செண்டுமல்லி சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Paneer Rose String",
+      "பன்னீர் ரோஜா சரம்",
+      "flower",
+      "Flower strings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Jasmine Garland",
+      "மல்லிகைப்பூ மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Mullai Garland",
+      "முல்லைப்பூ மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Jathi Malli Garland",
+      "ஜாதி மல்லி மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Kanakambaram Garland",
+      "கனகாம்பரம் மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Tuberose Garland",
+      "சம்பங்கி மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Red Rose Garland",
+      "சிவப்பு ரோஜா மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "White Rose Garland",
+      "வெள்ளை ரோஜா மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Pink Rose Garland",
+      "இளஞ்சிவப்பு ரோஜா மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Tulsi Garland",
+      "துளசி மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Bilva Leaves Garland",
+      "வில்வ இலை மாலை",
+      "flower",
+      "Garlands",
+      "piece",
+      "flower"
+    ],
+    [
+      "Red Rose Bouquet",
+      "சிவப்பு ரோஜா பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "White Rose Bouquet",
+      "வெள்ளை ரோஜா பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Pink Rose Bouquet",
+      "இளஞ்சிவப்பு ரோஜா பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Yellow Rose Bouquet",
+      "மஞ்சள் ரோஜா பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Gerbera Bouquet",
+      "ஜெர்பெரா பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Orchid Bouquet",
+      "ஆர்க்கிட் பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Lily Bouquet",
+      "லில்லி பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Carnation Bouquet",
+      "கார்னேஷன் பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Sunflower Bouquet",
+      "சூரியகாந்தி பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Dahlia Bouquet",
+      "டேலியா பூங்கொத்து",
+      "flower",
+      "Bouquets",
+      "bunch",
+      "flower"
+    ],
+    [
+      "Kumkum",
+      "குங்குமம்",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Sacred Ash",
+      "விபூதி",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Sandalwood Powder",
+      "சந்தனப் பொடி",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Pooja Turmeric",
+      "பூஜை மஞ்சள்",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Camphor",
+      "கற்பூரம்",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Sambrani",
+      "சாம்பிராணி",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Cup Sambrani",
+      "கப் சாம்பிராணி",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Benzoin Powder",
+      "சாம்பிராணிப் பொடி",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Rose Water",
+      "பன்னீர்",
+      "flower",
+      "Pooja essentials",
+      "piece",
+      "flower"
+    ],
+    [
+      "Akshata",
+      "அட்சதை",
+      "flower",
+      "Pooja essentials",
+      "packet",
+      "flower"
+    ],
+    [
+      "Clay Lamp",
+      "அகல் விளக்கு",
+      "flower",
+      "Lamps and wicks",
+      "piece",
+      "flower"
+    ],
+    [
+      "Brass Lamp",
+      "பித்தளை விளக்கு",
+      "flower",
+      "Lamps and wicks",
+      "piece",
+      "flower"
+    ],
+    [
+      "Kuthu Vilakku",
+      "குத்துவிளக்கு",
+      "flower",
+      "Lamps and wicks",
+      "piece",
+      "flower"
+    ],
+    [
+      "Kamakshi Lamp",
+      "காமாட்சி விளக்கு",
+      "flower",
+      "Lamps and wicks",
+      "piece",
+      "flower"
+    ],
+    [
+      "Ghee Lamp",
+      "நெய் விளக்கு",
+      "flower",
+      "Lamps and wicks",
+      "piece",
+      "flower"
+    ],
+    [
+      "Cotton Wicks",
+      "பஞ்சுத் திரி",
+      "flower",
+      "Lamps and wicks",
+      "packet",
+      "flower"
+    ],
+    [
+      "Lotus Stem Wicks",
+      "தாமரைத்தண்டு திரி",
+      "flower",
+      "Lamps and wicks",
+      "packet",
+      "flower"
+    ],
+    [
+      "Round Wicks",
+      "உருண்டைத் திரி",
+      "flower",
+      "Lamps and wicks",
+      "packet",
+      "flower"
+    ],
+    [
+      "Lamp Oil",
+      "விளக்கெண்ணெய்",
+      "flower",
+      "Lamps and wicks",
+      "packet",
+      "flower"
+    ],
+    [
+      "Five Oil Blend",
+      "பஞ்ச தீப எண்ணெய்",
+      "flower",
+      "Lamps and wicks",
+      "packet",
+      "flower"
+    ],
+    [
+      "Pooja Plate",
+      "பூஜைத் தட்டு",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Camphor Holder",
+      "கற்பூரத் தட்டு",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Incense Stand",
+      "ஊதுபத்தி ஸ்டாண்ட்",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Pooja Bell",
+      "பூஜை மணி",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Brass Kalash",
+      "பித்தளைக் கலசம்",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Copper Pot",
+      "செம்புக் குடம்",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Kumkum Box",
+      "குங்குமச் சிமிழ்",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Panchapatra",
+      "பஞ்சபாத்திரம்",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Ritual Spoon",
+      "உத்திரணி",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Conch",
+      "சங்கு",
+      "other",
+      "Pooja utensils",
+      "piece",
+      "pack"
+    ],
+    [
+      "Pooja Coconut",
+      "பூஜைத் தேங்காய்",
+      "fruit",
+      "Offerings",
+      "piece",
+      "coconut"
+    ],
+    [
+      "Banana",
+      "வாழைப்பழம்",
+      "fruit",
+      "Offerings",
+      "piece",
+      "banana"
+    ],
+    [
+      "Lemon",
+      "எலுமிச்சை",
+      "fruit",
+      "Offerings",
+      "piece",
+      "citrus"
+    ],
+    [
+      "Areca Nut",
+      "பாக்கு",
+      "flower",
+      "Offerings",
+      "packet",
+      "flower"
+    ],
+    [
+      "Puffed Rice",
+      "பொரி",
+      "flower",
+      "Offerings",
+      "packet",
+      "flower"
+    ],
+    [
+      "Sugar Candy",
+      "கல்கண்டு",
+      "flower",
+      "Offerings",
+      "packet",
+      "flower"
+    ],
+    [
+      "Panchamirtham",
+      "பஞ்சாமிர்தம்",
+      "flower",
+      "Offerings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Jaggery",
+      "வெல்லம்",
+      "flower",
+      "Offerings",
+      "kg",
+      "flower"
+    ],
+    [
+      "Honey",
+      "தேன்",
+      "flower",
+      "Offerings",
+      "piece",
+      "flower"
+    ],
+    [
+      "Flattened Rice",
+      "அவல்",
+      "flower",
+      "Offerings",
+      "packet",
+      "flower"
+    ],
+    [
+      "Mango Leaf Toran",
+      "மாவிலைத் தோரணம்",
+      "other",
+      "Decorations",
+      "piece",
+      "pack"
+    ],
+    [
+      "Coconut Leaf Toran",
+      "தென்னோலைத் தோரணம்",
+      "other",
+      "Decorations",
+      "piece",
+      "pack"
+    ],
+    [
+      "Banana Sapling",
+      "வாழைக்கன்று",
+      "other",
+      "Decorations",
+      "piece",
+      "pack"
+    ],
+    [
+      "Kolam Powder",
+      "கோலமாவு",
+      "other",
+      "Decorations",
+      "packet",
+      "pack"
+    ],
+    [
+      "Colour Kolam Powder",
+      "வண்ணக் கோலமாவு",
+      "other",
+      "Decorations",
+      "packet",
+      "pack"
+    ],
+    [
+      "Turmeric Thread",
+      "மஞ்சள் கயிறு",
+      "other",
+      "Decorations",
+      "piece",
+      "pack"
+    ],
+    [
+      "Sacred Thread",
+      "பூணூல்",
+      "other",
+      "Decorations",
+      "piece",
+      "pack"
+    ],
+    [
+      "Red Prayer Thread",
+      "சிவப்புக் காப்புக் கயிறு",
+      "other",
+      "Decorations",
+      "piece",
+      "pack"
+    ],
+    [
+      "Flower String Thread",
+      "பூ கட்டும் நூல்",
+      "other",
+      "Decorations",
+      "piece",
+      "pack"
+    ],
+    [
+      "Temple Umbrella",
+      "சாமி குடை",
+      "other",
+      "Decorations",
+      "piece",
+      "pack"
+    ],
+    [
+      "Homa Samagri",
+      "ஹோமப் பொருட்கள்",
+      "flower",
+      "Ritual supplies",
+      "packet",
+      "flower"
+    ],
+    [
+      "Havan Sticks",
+      "சமித்து",
+      "flower",
+      "Ritual supplies",
+      "bundle",
+      "flower"
+    ],
+    [
+      "Cow Dung Cake",
+      "வரட்டி",
+      "flower",
+      "Ritual supplies",
+      "piece",
+      "flower"
+    ],
+    [
+      "Navadhanyam",
+      "நவதானியம்",
+      "flower",
+      "Ritual supplies",
+      "packet",
+      "flower"
+    ],
+    [
+      "Navagraha Cloth",
+      "நவக்கிரகத் துணி",
+      "flower",
+      "Ritual supplies",
+      "packet",
+      "flower"
+    ],
+    [
+      "Pooja Cotton",
+      "பூஜைப் பஞ்சு",
+      "flower",
+      "Ritual supplies",
+      "packet",
+      "flower"
+    ],
+    [
+      "Sandal Paste",
+      "சந்தன பேஸ்ட்",
+      "flower",
+      "Ritual supplies",
+      "packet",
+      "flower"
+    ],
+    [
+      "Namam Clay",
+      "திருமண்",
+      "flower",
+      "Ritual supplies",
+      "packet",
+      "flower"
+    ],
+    [
+      "Srichurnam",
+      "ஸ்ரீசூர்ணம்",
+      "flower",
+      "Ritual supplies",
+      "packet",
+      "flower"
+    ],
+    [
+      "Kasthuri Turmeric",
+      "கஸ்தூரி மஞ்சள்",
+      "flower",
+      "Ritual supplies",
+      "packet",
+      "flower"
+    ],
+    [
+      "Sandalwood Incense Sticks",
+      "சந்தனம் ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Rose Incense Sticks",
+      "ரோஜா ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Jasmine Incense Sticks",
+      "மல்லிகை ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Lavender Incense Sticks",
+      "லாவெண்டர் ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Musk Incense Sticks",
+      "கஸ்தூரி ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Oudh Incense Sticks",
+      "ஊத் ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Loban Incense Sticks",
+      "லோபான் ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Camphor Incense Sticks",
+      "கற்பூரம் ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Vetiver Incense Sticks",
+      "வெட்டிவேர் ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Mixed Floral Incense Sticks",
+      "கலவை மலர் ஊதுபத்தி",
+      "flower",
+      "Incense",
+      "packet",
+      "flower"
+    ],
+    [
+      "Sandalwood Dhoop Cones",
+      "சந்தனம் தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Rose Dhoop Cones",
+      "ரோஜா தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Jasmine Dhoop Cones",
+      "மல்லிகை தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Lavender Dhoop Cones",
+      "லாவெண்டர் தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Musk Dhoop Cones",
+      "கஸ்தூரி தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Oudh Dhoop Cones",
+      "ஊத் தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Loban Dhoop Cones",
+      "லோபான் தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Camphor Dhoop Cones",
+      "கற்பூரம் தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Vetiver Dhoop Cones",
+      "வெட்டிவேர் தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ],
+    [
+      "Mixed Floral Dhoop Cones",
+      "கலவை மலர் தூபக் கூம்புகள்",
+      "flower",
+      "Dhoop",
+      "packet",
+      "flower"
+    ]
+  ],
+  "wholesale": [
+    [
+      "Ponni Boiled Rice",
+      "பொன்னி புழுங்கல் அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Ponni Raw Rice",
+      "பொன்னி பச்சரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Idli Rice",
+      "இட்லி அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Sona Masuri Rice",
+      "சோனா மசூரி அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Basmati Rice",
+      "பாஸ்மதி அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Seeraga Samba Rice",
+      "சீரக சம்பா அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Broken Rice",
+      "குருணை அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Matta Rice",
+      "மட்டை அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Brown Rice",
+      "கைக்குத்தல் பழுப்பு அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "IR 20 Rice",
+      "ஐஆர் 20 அரிசி",
+      "grain",
+      "Rice",
+      "sack",
+      "rice"
+    ],
+    [
+      "Wheat",
+      "கோதுமை",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Finger Millet",
+      "கேழ்வரகு",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Pearl Millet",
+      "கம்பு",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Foxtail Millet",
+      "தினை",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Little Millet",
+      "சாமை",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Barnyard Millet",
+      "குதிரைவாலி",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Kodo Millet",
+      "வரகு",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Sorghum",
+      "சோளம்",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Barley",
+      "பார்லி",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Maize",
+      "மக்காச்சோளம்",
+      "grain",
+      "Grains and millets",
+      "bag",
+      "rice"
+    ],
+    [
+      "Toor Dal",
+      "துவரம் பருப்பு",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Chana Dal",
+      "கடலைப் பருப்பு",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Moong Dal",
+      "பாசிப்பருப்பு",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Whole White Urad",
+      "வெள்ளை முழு உளுந்து",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Split White Urad",
+      "உடைத்த வெள்ளை உளுந்து",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Whole Black Urad",
+      "கருப்பு உளுந்து",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Masoor Dal",
+      "மசூர் பருப்பு",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Green Gram",
+      "பச்சைப்பயறு",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Roasted Gram",
+      "பொட்டுக்கடலை",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "Black Chickpeas",
+      "கருப்பு கொண்டைக்கடலை",
+      "grain",
+      "Pulses",
+      "bag",
+      "rice"
+    ],
+    [
+      "White Chickpeas",
+      "வெள்ளை கொண்டைக்கடலை",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Kidney Beans",
+      "ராஜ்மா",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "White Cowpeas",
+      "வெள்ளைக் காராமணி",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Red Cowpeas",
+      "சிவப்புக் காராமணி",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Horse Gram",
+      "கொள்ளு",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Dried Green Peas",
+      "காய்ந்த பச்சைப் பட்டாணி",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Dried White Peas",
+      "வெள்ளைப் பட்டாணி",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Dry Field Beans",
+      "உலர் மொச்சை",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Soybeans",
+      "சோயா பீன்ஸ்",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Split Black Urad",
+      "உடைத்த கருப்பு உளுந்து",
+      "grain",
+      "Beans and legumes",
+      "bag",
+      "rice"
+    ],
+    [
+      "Wheat Flour",
+      "கோதுமை மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Maida",
+      "மைதா",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Rice Flour",
+      "அரிசி மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Gram Flour",
+      "கடலை மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Ragi Flour",
+      "கேழ்வரகு மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Corn Flour",
+      "சோள ஸ்டார்ச் மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Bajji Mix",
+      "பஜ்ஜி மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Idiyappam Flour",
+      "இடியாப்ப மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Puttu Flour",
+      "புட்டு மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Multigrain Atta",
+      "பலதானிய மாவு",
+      "grain",
+      "Flours",
+      "bag",
+      "rice"
+    ],
+    [
+      "Sugar",
+      "சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Jaggery",
+      "வெல்லம்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Jaggery",
+      "கருப்பட்டி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Country Sugar",
+      "நாட்டுச் சர்க்கரை",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Rock Salt",
+      "கல் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Iodised Salt",
+      "அயோடின் உப்பு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Tamarind",
+      "புளி",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "spice"
+    ],
+    [
+      "Sugar Candy",
+      "கல்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Palm Candy",
+      "பனங்கற்கண்டு",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Dry Coconut",
+      "கொப்பரைத் தேங்காய்",
+      "grocery",
+      "Pantry basics",
+      "kg",
+      "pack"
+    ],
+    [
+      "Sunflower Oil",
+      "சூரியகாந்தி எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Groundnut Oil",
+      "கடலை எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Sesame Oil",
+      "நல்லெண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Coconut Oil",
+      "தேங்காய் எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Palm Oil",
+      "பாமாயில்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Rice Bran Oil",
+      "அரிசித் தவிட்டு எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Mustard Oil",
+      "கடுகு எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Ghee",
+      "நெய்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Vanaspati",
+      "வனஸ்பதி",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "pack"
+    ],
+    [
+      "Soybean Oil",
+      "சோயா எண்ணெய்",
+      "grocery",
+      "Oils and fats",
+      "carton",
+      "oil"
+    ],
+    [
+      "Mustard Seeds",
+      "கடுகு",
+      "spice",
+      "Whole spices",
+      "kg",
+      "spice"
+    ],
+    [
+      "Cumin",
+      "சீரகம்",
+      "spice",
+      "Whole spices",
+      "kg",
+      "spice"
+    ],
+    [
+      "Black Pepper",
+      "மிளகு",
+      "spice",
+      "Whole spices",
+      "kg",
+      "pepper"
+    ],
+    [
+      "Fennel",
+      "சோம்பு",
+      "spice",
+      "Whole spices",
+      "kg",
+      "spice"
+    ],
+    [
+      "Fenugreek",
+      "வெந்தயம்",
+      "spice",
+      "Whole spices",
+      "kg",
+      "spice"
+    ],
+    [
+      "Coriander Seeds",
+      "தனியா",
+      "spice",
+      "Whole spices",
+      "kg",
+      "spice"
+    ],
+    [
+      "Dry Red Chilli",
+      "காய்ந்த மிளகாய்",
+      "spice",
+      "Whole spices",
+      "kg",
+      "pepper"
+    ],
+    [
+      "Turmeric Fingers",
+      "விரலி மஞ்சள்",
+      "spice",
+      "Whole spices",
+      "kg",
+      "spice"
+    ],
+    [
+      "Carom Seeds",
+      "ஓமம்",
+      "spice",
+      "Whole spices",
+      "kg",
+      "spice"
+    ],
+    [
+      "Poppy Seeds",
+      "கசகசா",
+      "spice",
+      "Whole spices",
+      "kg",
+      "spice"
+    ],
+    [
+      "Turmeric Powder",
+      "மஞ்சள் தூள்",
+      "spice",
+      "Spice powders",
+      "box",
+      "spice"
+    ],
+    [
+      "Chilli Powder",
+      "மிளகாய்த்தூள்",
+      "spice",
+      "Spice powders",
+      "box",
+      "pepper"
+    ],
+    [
+      "Coriander Powder",
+      "மல்லித்தூள்",
+      "spice",
+      "Spice powders",
+      "box",
+      "spice"
+    ],
+    [
+      "Sambar Powder",
+      "சாம்பார் பொடி",
+      "spice",
+      "Spice powders",
+      "box",
+      "spice"
+    ],
+    [
+      "Rasam Powder",
+      "ரசப்பொடி",
+      "spice",
+      "Spice powders",
+      "box",
+      "spice"
+    ],
+    [
+      "Garam Masala",
+      "கரம் மசாலா",
+      "spice",
+      "Spice powders",
+      "box",
+      "spice"
+    ],
+    [
+      "Chicken Masala",
+      "சிக்கன் மசாலா",
+      "spice",
+      "Spice powders",
+      "box",
+      "spice"
+    ],
+    [
+      "Biryani Masala",
+      "பிரியாணி மசாலா",
+      "spice",
+      "Spice powders",
+      "box",
+      "spice"
+    ],
+    [
+      "Asafoetida Powder",
+      "பெருங்காயத் தூள்",
+      "spice",
+      "Spice powders",
+      "box",
+      "spice"
+    ],
+    [
+      "Pepper Powder",
+      "மிளகுத்தூள்",
+      "spice",
+      "Spice powders",
+      "box",
+      "pepper"
+    ],
+    [
+      "Potato Chips",
+      "உருளைக்கிழங்கு சிப்ஸ்",
+      "grocery",
+      "Snacks",
+      "carton",
+      "bread"
+    ],
+    [
+      "Banana Chips",
+      "வாழைக்காய் சிப்ஸ்",
+      "grocery",
+      "Snacks",
+      "carton",
+      "bread"
+    ],
+    [
+      "Murukku",
+      "முறுக்கு",
+      "grocery",
+      "Snacks",
+      "carton",
+      "bread"
+    ],
+    [
+      "Mixture",
+      "மிக்சர்",
+      "grocery",
+      "Snacks",
+      "carton",
+      "bread"
+    ],
+    [
+      "Ribbon Pakoda",
+      "ரிப்பன் பக்கோடா",
+      "grocery",
+      "Snacks",
+      "carton",
+      "pack"
+    ],
+    [
+      "Kara Sev",
+      "காராசேவு",
+      "grocery",
+      "Snacks",
+      "carton",
+      "pack"
+    ],
+    [
+      "Thattai",
+      "தட்டை",
+      "grocery",
+      "Snacks",
+      "carton",
+      "pack"
+    ],
+    [
+      "Peanut Chikki",
+      "கடலை மிட்டாய்",
+      "grocery",
+      "Snacks",
+      "carton",
+      "pack"
+    ],
+    [
+      "Popcorn",
+      "பாப்கார்ன்",
+      "grocery",
+      "Snacks",
+      "carton",
+      "pack"
+    ],
+    [
+      "Corn Puffs",
+      "கார்ன் பஃப்ஸ்",
+      "grocery",
+      "Snacks",
+      "carton",
+      "pack"
+    ],
+    [
+      "Marie Biscuits",
+      "மேரி பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Glucose Biscuits",
+      "குளுக்கோஸ் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Milk Biscuits",
+      "பால் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Salt Biscuits",
+      "உப்பு பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Chocolate Cream Biscuits",
+      "சாக்லேட் கிரீம் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Digestive Biscuits",
+      "டைஜெஸ்டிவ் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Butter Cookies",
+      "பட்டர் குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Coconut Cookies",
+      "தேங்காய் குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Wafer Biscuits",
+      "வேஃபர் பிஸ்கட்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Cashew Cookies",
+      "முந்திரி குக்கீஸ்",
+      "bakery",
+      "Biscuits",
+      "carton",
+      "bread"
+    ],
+    [
+      "Tea Dust",
+      "டீ தூள்",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Leaf Tea",
+      "இலைத் தேயிலை",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Filter Coffee",
+      "ஃபில்டர் காபித்தூள்",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Instant Coffee",
+      "இன்ஸ்டன்ட் காபி",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Malt Drink Powder",
+      "மால்ட் பானப் பொடி",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Drinking Water",
+      "குடிநீர்",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Soda",
+      "சோடா",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Cola",
+      "கோலா",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Mango Drink",
+      "மாம்பழ பானம்",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Lemon Drink",
+      "எலுமிச்சை பானம்",
+      "beverage",
+      "Drinks",
+      "carton",
+      "drink"
+    ],
+    [
+      "Laundry Soap",
+      "துணி சோப்பு",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "soap"
+    ],
+    [
+      "Detergent Powder",
+      "சலவைத் தூள்",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "soap"
+    ],
+    [
+      "Liquid Detergent",
+      "திரவ சலவை சோப்பு",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "soap"
+    ],
+    [
+      "Dishwash Bar",
+      "பாத்திர சோப்பு",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "soap"
+    ],
+    [
+      "Dishwash Liquid",
+      "பாத்திரம் கழுவும் திரவம்",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "soap"
+    ],
+    [
+      "Scrub Pad",
+      "பாத்திரத் தேய்ப்பான்",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "pack"
+    ],
+    [
+      "Floor Cleaner",
+      "தரை சுத்திகரிப்பான்",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "soap"
+    ],
+    [
+      "Toilet Cleaner",
+      "கழிப்பறை சுத்திகரிப்பான்",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "oil"
+    ],
+    [
+      "Broom",
+      "துடைப்பம்",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "pack"
+    ],
+    [
+      "Garbage Bags",
+      "குப்பைப் பைகள்",
+      "grocery",
+      "Cleaning",
+      "carton",
+      "pack"
+    ],
+    [
+      "Bath Soap",
+      "குளியல் சோப்பு",
+      "grocery",
+      "Personal care",
+      "box",
+      "soap"
+    ],
+    [
+      "Toothpaste",
+      "பற்பசை",
+      "grocery",
+      "Personal care",
+      "box",
+      "soap"
+    ],
+    [
+      "Toothbrush",
+      "பல் துலக்கி",
+      "grocery",
+      "Personal care",
+      "box",
+      "soap"
+    ],
+    [
+      "Shampoo",
+      "ஷாம்பு",
+      "grocery",
+      "Personal care",
+      "box",
+      "soap"
+    ],
+    [
+      "Hair Oil",
+      "கூந்தல் எண்ணெய்",
+      "grocery",
+      "Personal care",
+      "box",
+      "oil"
+    ],
+    [
+      "Hand Wash",
+      "கை கழுவும் திரவம்",
+      "grocery",
+      "Personal care",
+      "box",
+      "soap"
+    ],
+    [
+      "Talcum Powder",
+      "முகப் பவுடர்",
+      "grocery",
+      "Personal care",
+      "box",
+      "pack"
+    ],
+    [
+      "Sanitary Pads",
+      "சானிட்டரி நாப்கின்",
+      "grocery",
+      "Personal care",
+      "box",
+      "pack"
+    ],
+    [
+      "Baby Diapers",
+      "குழந்தை டயப்பர்",
+      "grocery",
+      "Personal care",
+      "box",
+      "pack"
+    ],
+    [
+      "Shaving Razor",
+      "சவரக் கத்தி",
+      "grocery",
+      "Personal care",
+      "box",
+      "pack"
+    ],
+    [
+      "Matchbox",
+      "தீப்பெட்டி",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "Candle",
+      "மெழுகுவர்த்தி",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "Mosquito Coil",
+      "கொசுவர்த்தி",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "AA Battery",
+      "ஏஏ பேட்டரி",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "LED Bulb",
+      "எல்இடி பல்பு",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "Ballpoint Pen",
+      "பால் பாயிண்ட் பேனா",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "Notebook",
+      "நோட்டு",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "Paper Cups",
+      "காகிதக் குவளைகள்",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "Tissue Paper",
+      "டிஷ்யூ பேப்பர்",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ],
+    [
+      "Aluminium Foil",
+      "அலுமினிய ஃபாயில்",
+      "other",
+      "Household",
+      "dozen",
+      "pack"
+    ]
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+    "projectRoot":  "C:\\Users\\jgoku\\OneDrive\\Desktop\\WastageTracker\\WastageTracker",
+    "dockerStarted":  false,
+    "servers":  [
+                    {
+                        "name":  "backend",
+                        "pid":  7620,
+                        "startedUtc":  "2026-12-27T12:59:57.8444969Z"
+                    },
+                    {
+                        "name":  "mobile",
+                        "pid":  30592,
+                        "startedUtc":  "2026-12-27T12:59:58.1405508Z"
+                    }
+                ]
+}
