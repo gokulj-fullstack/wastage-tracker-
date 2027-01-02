@@ -1,0 +1,28 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+db.sqlite3
+db.sqlite3-journal
+
+# Local secrets & runtime state
+.env
+.env.local
+.local_env.bat
+local.env.bat
+razorpay-keys.env
+.runtime/
+.private-photos/
+backups/
+
+# Node / Expo / Android builds
+node_modules/
+.expo/
+dist/
+*.jks
+*.keystore
+google-services.json
+.gradle/
+*.log

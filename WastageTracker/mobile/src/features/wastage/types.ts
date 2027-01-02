@@ -1,0 +1,42 @@
+export type Source = "manual" | "ocr_confirmed" | "ocr_corrected";
+export type Entry = {
+  id: string;
+  item_id: number;
+  item_name: string;
+  item_name_ta: string;
+  item_category?: import("@/features/catalogue/types").Category;
+  item_icon_key?: string;
+  item_photo_url?: string | null;
+  unit: string;
+  wastage_type_id: number;
+  type_name: string;
+  weight_kg: string;
+  weight_ocr_kg: string | null;
+  weight_source: Source;
+  cost_per_unit: string;
+  total_cost: string;
+  photo_url: string | null;
+  staff_name: string;
+  created_at: string;
+  corrected: boolean;
+};
+export type Draft = {
+  id: string;
+  item_id: number;
+  wastage_type_id: number;
+  weight_kg: string;
+  cost_per_unit?: string;
+  weight_ocr_kg?: string;
+  weight_source: Source;
+  created_at: string;
+  photoUri?: string;
+  itemName: string;
+  typeName: string;
+  estimate: string;
+};
+export type Page<T> = {
+  count: number;
+  next: string | null;
+  previous: string | null;
+  results: T[];
+};

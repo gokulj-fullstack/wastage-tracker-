@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Wastage Tracker",
+    "slug": "wastage-tracker",
+    "version": "1.0.0",
+    "scheme": "wastagetracker",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.wastagetracker.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#17633E"
+      },
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Wastage Tracker to capture produce and scale photos.",
+          "recordAudioAndroid": false
+        }
+      ],
+      "@sentry/react-native",
+      "expo-sharing"
+    ],
+    "icon": "./assets/icon.png",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "8c9a480c-2801-4bdb-86da-6e6505dc4c67"
+      }
+    },
+    "owner": "dollus-team"
+  }
+}
