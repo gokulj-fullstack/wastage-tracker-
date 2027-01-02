@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { FlatList, Modal, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useAuth } from "@/features/auth/AuthProvider";
 import { CATEGORIES } from "@/features/catalogue/types";
 import { ProductIcon } from "@/features/catalogue/ProductIcon";
@@ -23,6 +24,7 @@ type SelectedEntry = {
 
 export function BulkLabelPrint({ visible, products, onClose }: Props) {
   const { state, api } = useAuth();
+  const insets = useSafeAreaInsets();
   const userId = state.status === "ready" ? state.user.id : undefined;
 
   const [search, setSearch] = useState("");
@@ -30,6 +32,8 @@ export function BulkLabelPrint({ visible, products, onClose }: Props) {
   const [selected, setSelected] = useState<Record<number, number>>({});
   const [step, setStep] = useState<"select" | "preview">("select");
   const [template, setTemplate] = useState<LabelTemplateId>("fresh_green");
+  const [showTemplates, setShowTemplates] = useState(false);
+  const [showCategories, setShowCategories] = useState(false);
   const [pageIdx, setPageIdx] = useState(0);
   const [a4Width, setA4Width] = useState(320);
   const [busy, setBusy] = useState(false);
@@ -161,34 +165,57 @@ export function BulkLabelPrint({ visible, products, onClose }: Props) {
   };
 
   const activeSheet = sheets[Math.min(pageIdx, Math.max(0, sheets.length - 1))];
+  const activeTplIdx = Math.max(0, LABEL_TEMPLATES.findIndex((t) => t.id === template));
+  const activeTpl = LABEL_TEMPLATES[activeTplIdx] ?? LABEL_TEMPLATES[0];
+  const activeCatLabel = category === "all" ? "All" : (CATEGORIES.find((c) => c.value === category)?.label ?? category);
+
   const templatePicker = (
     <View style={s.tplWrap}>
-      <Text style={s.tplTitle}>Label Design Template (choose 1 of 5)</Text>
-      <View style={s.tplRow}>
-        {LABEL_TEMPLATES.map((tpl, idx) => {
-          const active = template === tpl.id;
-          const activeTint =
-            tpl.id === "royal_navy" ? "#DBEAFE" : tpl.id === "modern_slate" ? "#CCFBF1" : tpl.curBg;
-          return (
-            <Pressable
-              key={tpl.id}
-              accessibilityRole="button"
-              accessibilityState={{ selected: active }}
-              onPress={() => setTemplate(tpl.id)}
-              style={[s.tplChip, active && { borderColor: tpl.border, borderWidth: 2, backgroundColor: activeTint }]}
-            >
-              <View style={s.tplSwatches}>
-                <View style={[s.tplDot, { backgroundColor: tpl.dark }]} />
-                <View style={[s.tplDot, { backgroundColor: tpl.curBg, borderWidth: 1, borderColor: tpl.border }]} />
-              </View>
-              <View style={{ flexShrink: 1 }}>
-                <Text style={[s.tplName, { color: tpl.dark }]}>{idx + 1}. {tpl.name}</Text>
-                <Text style={s.tplSub}>{tpl.subtitle}</Text>
-              </View>
-            </Pressable>
-          );
-        })}
-      </View>
+      <Pressable
+        accessibilityRole="button"
+        onPress={() => setShowTemplates((v) => !v)}
+        style={s.tplToggle}
+      >
+        <View style={s.tplSwatches}>
+          <View style={[s.tplDot, { backgroundColor: activeTpl.dark }]} />
+          <View style={[s.tplDot, { backgroundColor: activeTpl.curBg, borderWidth: 1, borderColor: activeTpl.border }]} />
+        </View>
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <Text style={s.tplTitle}>Template: {activeTplIdx + 1}. {activeTpl.name}</Text>
+          <Text style={s.tplSub}>{activeTpl.subtitle}</Text>
+        </View>
+        <Text style={s.toggleLink}>{showTemplates ? "Hide ▴" : "Change ▾"}</Text>
+      </Pressable>
+      {showTemplates && (
+        <View style={s.tplRow}>
+          {LABEL_TEMPLATES.map((tpl, idx) => {
+            const active = template === tpl.id;
+            const activeTint =
+              tpl.id === "royal_navy" ? "#DBEAFE" : tpl.id === "modern_slate" ? "#CCFBF1" : tpl.curBg;
+            return (
+              <Pressable
+                key={tpl.id}
+                accessibilityRole="button"
+                accessibilityState={{ selected: active }}
+                onPress={() => {
+                  setTemplate(tpl.id);
+                  setShowTemplates(false);
+                }}
+                style={[s.tplChip, active && { borderColor: tpl.border, borderWidth: 2, backgroundColor: activeTint }]}
+              >
+                <View style={s.tplSwatches}>
+                  <View style={[s.tplDot, { backgroundColor: tpl.dark }]} />
+                  <View style={[s.tplDot, { backgroundColor: tpl.curBg, borderWidth: 1, borderColor: tpl.border }]} />
+                </View>
+                <View style={{ flexShrink: 1 }}>
+                  <Text style={[s.tplName, { color: tpl.dark }]}>{idx + 1}. {tpl.name}</Text>
+                  <Text style={s.tplSub}>{tpl.subtitle}</Text>
+                </View>
+              </Pressable>
+            );
+          })}
+        </View>
+      )}
     </View>
   );
 
@@ -200,40 +227,55 @@ export function BulkLabelPrint({ visible, products, onClose }: Props) {
           scroll={false}
           right={<LinkText onPress={closeAll}>Close</LinkText>}
         >
-          <View style={s.topControls}>
-            {templatePicker}
-            <TextBox
-              value={search}
-              onChangeText={setSearch}
-              placeholder="Search products (English or தமிழ்)"
-              accessibilityLabel="Search products to print"
-            />
-            <Chips
-              options={[{ value: "all", label: "All" }, ...CATEGORIES]}
-              value={category}
-              onChange={setCategory}
-            />
-            <View style={s.rowGap}>
-              <View style={{ flex: 1 }}>
-                <Button title={`Select All (${filtered.length})`} variant="secondary" onPress={selectAllFiltered} />
-              </View>
-              <View style={{ flex: 1 }}>
-                <Button title="Clear Selection" variant="secondary" disabled={!selectedCount} onPress={clearSelection} />
-              </View>
-            </View>
-            <View style={s.summaryBar}>
-              <Text style={s.summaryText}>
-                Selected: {selectedCount} {selectedCount === 1 ? "product" : "products"} · {totalLabels} labels · {totalSheets} A4 {totalSheets === 1 ? "sheet" : "sheets"}
-              </Text>
-            </View>
-            {!!error && <Notice message={error} />}
-          </View>
-
           <FlatList
+            style={{ flex: 1 }}
             data={filtered}
             keyExtractor={(item) => String(item.id)}
             contentContainerStyle={s.list}
             keyboardShouldPersistTaps="handled"
+            ListHeaderComponent={
+              <View style={s.topControls}>
+                {templatePicker}
+                <TextBox
+                  value={search}
+                  onChangeText={setSearch}
+                  placeholder="Search products (English or தமிழ்)"
+                  accessibilityLabel="Search products to print"
+                />
+                <Pressable
+                  accessibilityRole="button"
+                  onPress={() => setShowCategories((v) => !v)}
+                  style={s.catToggle}
+                >
+                  <Text style={s.catToggleText}>Category: {activeCatLabel}</Text>
+                  <Text style={s.toggleLink}>{showCategories ? "Hide ▴" : "Filter ▾"}</Text>
+                </Pressable>
+                {showCategories && (
+                  <Chips
+                    options={[{ value: "all", label: "All" }, ...CATEGORIES]}
+                    value={category}
+                    onChange={(v) => {
+                      setCategory(v);
+                      setShowCategories(false);
+                    }}
+                  />
+                )}
+                <View style={s.rowGap}>
+                  <View style={{ flex: 1 }}>
+                    <Button title={`Select All (${filtered.length})`} variant="secondary" onPress={selectAllFiltered} />
+                  </View>
+                  <View style={{ flex: 1 }}>
+                    <Button title="Clear Selection" variant="secondary" disabled={!selectedCount} onPress={clearSelection} />
+                  </View>
+                </View>
+                <View style={s.summaryBar}>
+                  <Text style={s.summaryText}>
+                    Selected: {selectedCount} {selectedCount === 1 ? "product" : "products"} · {totalLabels} labels · {totalSheets} A4 {totalSheets === 1 ? "sheet" : "sheets"}
+                  </Text>
+                </View>
+                {!!error && <Notice message={error} />}
+              </View>
+            }
             renderItem={({ item }) => {
               const copies = selected[item.id] ?? 0;
               const isChecked = copies > 0;
@@ -286,12 +328,12 @@ export function BulkLabelPrint({ visible, products, onClose }: Props) {
             }}
           />
 
-          <View style={s.footer}>
+          <View style={[s.footer, { paddingBottom: Math.max(16, insets.bottom + 10) }]}>
             <Button
               title={
                 selectedCount
-                  ? `Print Price Labels (${totalLabels} labels · ${totalSheets} A4)`
-                  : "Print Price Labels"
+                  ? `Preview & Print (${totalLabels} labels · ${totalSheets} A4)`
+                  : "Select products to preview & print"
               }
               disabled={!selectedCount}
               onPress={openPreview}
@@ -304,7 +346,7 @@ export function BulkLabelPrint({ visible, products, onClose }: Props) {
           scroll={false}
           right={<LinkText onPress={() => setStep("select")}>Back</LinkText>}
         >
-          <ScrollView contentContainerStyle={s.previewScroll}>
+          <ScrollView style={{ flex: 1 }} contentContainerStyle={s.previewScroll}>
             <Card>
               <Heading>Print Summary</Heading>
               <Muted>
@@ -373,7 +415,7 @@ export function BulkLabelPrint({ visible, products, onClose }: Props) {
             })()}
           </ScrollView>
 
-          <View style={s.previewFooter}>
+          <View style={[s.previewFooter, { paddingBottom: Math.max(14, insets.bottom + 10) }]}>
             <View style={s.rowGap}>
               <View style={{ flex: 1 }}>
                 <Button title="Print" busy={busy} onPress={() => void handlePrint()} />
@@ -391,8 +433,33 @@ export function BulkLabelPrint({ visible, products, onClose }: Props) {
 }
 
 const s = StyleSheet.create({
-  topControls: { paddingHorizontal: 16, paddingTop: 10, gap: 10 },
-  tplWrap: { gap: 6 },
+  topControls: { gap: 10, paddingBottom: 6 },
+  tplWrap: { gap: 8 },
+  tplToggle: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 10,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: colors.border,
+    backgroundColor: colors.surface,
+  },
+  catToggle: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: colors.border,
+    backgroundColor: colors.surface,
+  },
+  catToggleText: { fontSize: 13, fontWeight: "700", color: colors.text, flexShrink: 1 },
+  toggleLink: { fontSize: 13, fontWeight: "800", color: colors.primary, flexShrink: 0 },
   tplTitle: { fontSize: 13, fontWeight: "800", color: colors.text },
   tplRow: { flexDirection: "row", flexWrap: "wrap", gap: 8, paddingVertical: 2 },
   tplChip: {

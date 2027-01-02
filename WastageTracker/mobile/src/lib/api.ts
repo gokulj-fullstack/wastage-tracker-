@@ -97,7 +97,7 @@ export async function request<T>(
     );
   }
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 20000);
+  const timeout = setTimeout(() => controller.abort(), 60000);
   try {
     const response = await fetch(baseUrl() + path, {
       method: options.method ?? "GET",
@@ -127,6 +127,12 @@ export async function request<T>(
       : ((await response.json()) as T);
   } catch (error) {
     if (error instanceof ApiError) throw error;
+    if (error instanceof Error && error.name === "AbortError") {
+      throw new ApiError(
+        0,
+        "Server took too long to respond (it may be waking up). Please tap again.",
+      );
+    }
     throw new ApiError(
       0,
       "Could not connect to the server. Check your connection.",
