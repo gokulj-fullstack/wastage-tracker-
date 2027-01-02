@@ -90,7 +90,14 @@ CACHES = {
     "default": (
         {"BACKEND": "django.core.cache.backends.locmem.LocMemCache", "LOCATION": "auth-local"}
         if DEBUG
-        else {"BACKEND": "django.core.cache.backends.redis.RedisCache", "LOCATION": os.environ["REDIS_URL"]}
+        else {
+            "BACKEND": "django.core.cache.backends.redis.RedisCache",
+            "LOCATION": os.environ["REDIS_URL"].strip().strip('"').strip("'"),
+            "OPTIONS": {
+                "socket_connect_timeout": 5,
+                "socket_timeout": 5,
+            },
+        }
     )
 }
 
@@ -98,6 +105,7 @@ REST_FRAMEWORK = {
     "DEFAULT_AUTHENTICATION_CLASSES": ("rest_framework_simplejwt.authentication.JWTAuthentication",),
     "DEFAULT_PERMISSION_CLASSES": ("rest_framework.permissions.IsAuthenticated",),
     "DEFAULT_RENDERER_CLASSES": ("rest_framework.renderers.JSONRenderer",),
+    "EXCEPTION_HANDLER": "common.errors.api_exception_handler",
     "DEFAULT_THROTTLE_RATES": {"login_ip": "20/min", "token_refresh": "30/min", "signup_ip": "5/min", "recovery_ip": "5/min", "account_action": "5/min"},
     # The default, direct server trusts REMOTE_ADDR. Configure only trusted proxy
     # hops at deployment, after ensuring the proxy strips inbound forwarded headers.
@@ -144,9 +152,26 @@ RAZORPAY_KEY_SECRET = _payment_setting("RAZORPAY_KEY_SECRET", "")
 RAZORPAY_PLAN_ID = _payment_setting("RAZORPAY_PLAN_ID", "")
 RAZORPAY_TOTAL_COUNT = int(_payment_setting("RAZORPAY_TOTAL_COUNT", "12"))
 RAZORPAY_WEBHOOK_SECRET = _payment_setting("RAZORPAY_WEBHOOK_SECRET", "")
-LOGGING = {"version": 1, "disable_existing_loggers": False,
-           "handlers": {"console": {"class": "logging.StreamHandler"}},
-           "loggers": {"tracking.audit": {"handlers": ["console"], "level": "INFO", "propagate": False}}}
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+    "formatters": {
+        "standard": {
+            "format": "[%(asctime)s] %(levelname)s %(name)s: %(message)s",
+        },
+    },
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+            "formatter": "standard",
+        },
+    },
+    "loggers": {
+        "tracking.audit": {"handlers": ["console"], "level": "INFO", "propagate": False},
+        "common.errors": {"handlers": ["console"], "level": "ERROR", "propagate": False},
+        "django.request": {"handlers": ["console"], "level": "ERROR", "propagate": False},
+    },
+}
 if os.getenv("AUDIT_LOG_FILE"):
     LOGGING["handlers"]["audit_file"] = {"class": "logging.handlers.RotatingFileHandler",
         "filename": os.environ["AUDIT_LOG_FILE"], "maxBytes": 10 * 1024 * 1024,
@@ -156,9 +181,9 @@ if os.getenv("SENTRY_DSN"):
     import sentry_sdk
     sentry_sdk.init(dsn=os.environ["SENTRY_DSN"], send_default_pii=False, traces_sample_rate=0.0)
 
-# Self-service signup: production requires explicit enablement and SMTP verification.
+# Self-service signup: production requires explicit enablement and SMTP verification by default.
 PUBLIC_SIGNUP_ENABLED = os.getenv("PUBLIC_SIGNUP_ENABLED", "1" if DEBUG else "0") == "1"
-SIGNUP_REQUIRE_EMAIL = not DEBUG or os.getenv("SIGNUP_REQUIRE_EMAIL", "0") == "1"
+SIGNUP_REQUIRE_EMAIL = os.getenv("SIGNUP_REQUIRE_EMAIL", "0" if DEBUG else "1") == "1"
 PUBLIC_WEB_URL = os.getenv("PUBLIC_WEB_URL", "http://localhost:8000" if DEBUG else "").rstrip("/")
 EMAIL_HOST = os.getenv("EMAIL_HOST", "")
 DEFAULT_FROM_EMAIL = os.getenv("DEFAULT_FROM_EMAIL", "noreply@wastagetracker.local" if DEBUG else "")
